@@ -1561,5 +1561,65 @@
   "expires": null,
   "status": "queued",
   "publish_at": "2026-12-03T20:07:00Z"
+ },
+ {
+  "id": "premed-shadowing-guide-1",
+  "post": "premed-shadowing-guide",
+  "board": "medschool",
+  "image": "pins/premed-shadowing-guide-1.jpg",
+  "title": "How to Find Physician Shadowing as a Premed (Free Planner)",
+  "description": "Finding shadowing can feel impossible, but you've got this! Start with people you already know, send a short and specific email, follow up once, and log your hours the same day. Free 2-page shadowing planner and log from a fellow med student.",
+  "template": "list",
+  "expires": null,
+  "status": "queued",
+  "publish_at": "2026-11-30T20:07:00Z"
+ },
+ {
+  "id": "premed-shadowing-guide-2",
+  "post": "premed-shadowing-guide",
+  "board": "medschool",
+  "image": "pins/premed-shadowing-guide-2.jpg",
+  "title": "Premed Shadowing Tip: Start With People You Already Know",
+  "description": "Your own doctors, your advising office, your professors and your volunteering supervisor are the easiest yeses for shadowing. Here's how to ask kindly, what to do the day of, and how to log it for your application, with a free printable planner!",
+  "template": "hook",
+  "expires": null,
+  "status": "queued",
+  "publish_at": "2026-12-02T20:07:00Z"
+ },
+ {
+  "id": "premed-shadowing-guide-3",
+  "post": "premed-shadowing-guide",
+  "board": "medschool",
+  "image": "pins/premed-shadowing-guide-3.jpg",
+  "title": "Shadowing Planner for Premeds: Who to Ask and What to Write",
+  "description": "A free printable to plan your physician shadowing: where to look, how to write a short ask, what to do when nobody replies (so normal!), and a list of people to try. Made by a current med student.",
+  "template": "split",
+  "expires": null,
+  "status": "queued",
+  "publish_at": "2026-12-04T20:07:00Z"
+ },
+ {
+  "id": "premed-shadowing-guide-4",
+  "post": "premed-shadowing-guide",
+  "board": "medschool",
+  "image": "pins/premed-shadowing-guide-4.jpg",
+  "title": "Free Shadowing Hours Log for Premeds (+ Day-Of Checklist)",
+  "description": "Log your shadowing hours the same day: date, doctor, specialty and three lines on what you saw and learned. Plus a day-of checklist and AMCAS Work/Activities basics from the 2027 Applicant Guide. Free printable!",
+  "template": "stack",
+  "expires": null,
+  "status": "queued",
+  "publish_at": "2026-12-06T20:07:00Z"
+ },
+ {
+  "id": "premed-shadowing-guide-5",
+  "post": "premed-shadowing-guide",
+  "board": "medschool",
+  "image": "pins/premed-shadowing-guide-5.jpg",
+  "title": "Premed Shadowing Guide + Hours Log (Free Printable)",
+  "description": "Everything for shadowing a doctor in one place: how to find someone, a kind email outline, what to do the day of, and a log for your hours that makes your AMCAS entry so much easier later. Free 2-page printable!",
+  "template": "fan",
+  "expires": null,
+  "status": "queued",
+  "publish_at": "2026-12-08T20:07:00Z"
  }
 ]

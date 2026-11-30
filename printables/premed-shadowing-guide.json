@@ -1,0 +1,218 @@
+{
+ "slug": "premed-shadowing-guide",
+ "title": "Shadowing Planner",
+ "subtitle": "find it, ask, log it",
+ "theme": "med-blue",
+ "type": "list",
+ "board": "medschool",
+ "checkbox": true,
+ "site_label": "med mapped",
+ "pages": [
+  {
+   "title": "Find it and ask",
+   "note": "Shadowing expectations vary by school, so check the schools you're interested in (MSAR is a good place to look). AMCAS details on page 2 are from the AAMC's 2027 AMCAS Applicant Guide; confirm them for your cycle.",
+   "sections": [
+    {
+     "h": "Start with people you know",
+     "items": [
+      "Your own doctors (PCP, dentist, eye doctor)",
+      "Your prehealth or advising office",
+      "Professors or research mentors with MD friends",
+      "Your clinical volunteering or job supervisor",
+      "Family friends, classmates' parents, alumni"
+     ]
+    },
+    {
+     "h": "Then widen the search",
+     "items": [
+      "Hospital volunteer or student programs",
+      "Local clinics and private practices",
+      "Your school's premed club or alumni network",
+      "A mix of specialties, including primary care"
+     ]
+    },
+    {
+     "h": "Write a short, kind ask",
+     "items": [
+      "Use their name: \"Dear Dr. ___\"",
+      "Say who you are and your school in one line",
+      "Say why you'd like to shadow them, specifically",
+      "Offer to work around their schedule",
+      "Ask a few weeks before you hope to start",
+      "One person per email, never a mass email"
+     ]
+    },
+    {
+     "h": "If you don't hear back",
+     "items": [
+      "Wait about two weeks, then follow up once",
+      "Try their office manager or front desk",
+      "Move on kindly and ask the next person",
+      "A no (or no reply) is normal. Keep going!"
+     ]
+    },
+    {
+     "h": "People I can ask",
+     "items": [
+      "",
+      "",
+      "",
+      "",
+      ""
+     ]
+    },
+    {
+     "h": "Good questions to ask (at the right moment)",
+     "items": [
+      "Why did you choose this specialty?",
+      "What does a typical week look like?",
+      "What's the hardest part of your job?",
+      "What do you wish you'd known as a premed?",
+      "What surprised you most in training?",
+      "Is there anyone else you'd suggest I shadow?"
+     ]
+    },
+    {
+     "h": "Specialties I'd like to see",
+     "items": [
+      "Primary care (family med, internal med, peds)",
+      "",
+      "",
+      "",
+      ""
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The day of, and logging it",
+   "sections": [
+    {
+     "h": "Before the day",
+     "items": [
+      "Finish any HIPAA form or paperwork they send",
+      "Confirm time, place and what to wear",
+      "Plan to dress professionally and comfortably",
+      "Pack a small notebook and a water bottle"
+     ]
+    },
+    {
+     "h": "While you're there",
+     "items": [
+      "Introduce yourself as a premed student",
+      "Step out whenever a patient prefers privacy",
+      "Take notes between patients, not in front of them",
+      "Ask questions at good moments, not mid-visit",
+      "Never write down patient names or details"
+     ]
+    },
+    {
+     "h": "Right after",
+     "items": [
+      "Log the date, hours, doctor and specialty",
+      "Write 3 lines: what I saw, felt and learned",
+      "Send a thank-you note within a day or two",
+      "Ask if you can come back (if it went well!)"
+     ]
+    },
+    {
+     "h": "For your AMCAS application",
+     "items": [
+      "Up to 15 experiences in Work/Activities",
+      "700 characters to describe each one",
+      "Up to 3 Most Meaningful (1,325 more characters)",
+      "Add a contact who can verify each one",
+      "Can't be edited after you first submit"
+     ]
+    },
+    {
+     "h": "My shadowing log (date · doctor · hours)",
+     "items": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ]
+    },
+    {
+     "h": "What I saw, felt and learned",
+     "items": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ]
+    },
+    {
+     "h": "Thank-you notes sent (doctor · date)",
+     "items": [
+      "",
+      "",
+      "",
+      ""
+     ]
+    }
+   ]
+  }
+ ],
+ "pins": [
+  {
+   "template": "list",
+   "headline": "How to find shadowing as a premed",
+   "kicker": "Free printable planner",
+   "items": [
+    "Start with doctors you already know",
+    "Send one short, specific email",
+    "Follow up once after two weeks",
+    "Take notes between patients",
+    "Log hours the same day"
+   ],
+   "title": "How to Find Physician Shadowing as a Premed (Free Planner)",
+   "description": "Finding shadowing can feel impossible, but you've got this! Start with people you already know, send a short and specific email, follow up once, and log your hours the same day. Free 2-page shadowing planner and log from a fellow med student."
+  },
+  {
+   "template": "hook",
+   "kicker": "Shadowing tip",
+   "quote": "Ask the doctors you already know first",
+   "headline": "Warm asks beat cold emails",
+   "sub": "Premed shadowing guide + free log",
+   "title": "Premed Shadowing Tip: Start With People You Already Know",
+   "description": "Your own doctors, your advising office, your professors and your volunteering supervisor are the easiest yeses for shadowing. Here's how to ask kindly, what to do the day of, and how to log it for your application, with a free printable planner!"
+  },
+  {
+   "template": "split",
+   "headline": "Shadowing, without the awkward",
+   "kicker": "Free 2-page planner",
+   "sub": "Who to ask, what to write, and how to follow up.",
+   "page": 1,
+   "title": "Shadowing Planner for Premeds: Who to Ask and What to Write",
+   "description": "A free printable to plan your physician shadowing: where to look, how to write a short ask, what to do when nobody replies (so normal!), and a list of people to try. Made by a current med student."
+  },
+  {
+   "template": "stack",
+   "headline": "Your shadowing log, ready to fill",
+   "kicker": "Free printable",
+   "page": 2,
+   "title": "Free Shadowing Hours Log for Premeds (+ Day-Of Checklist)",
+   "description": "Log your shadowing hours the same day: date, doctor, specialty and three lines on what you saw and learned. Plus a day-of checklist and AMCAS Work/Activities basics from the 2027 Applicant Guide. Free printable!"
+  },
+  {
+   "template": "fan",
+   "headline": "Premed shadowing, mapped out",
+   "kicker": "2 page printable · free",
+   "sub": "Find it, ask, show up, log it",
+   "pages": [
+    1,
+    2
+   ],
+   "title": "Premed Shadowing Guide + Hours Log (Free Printable)",
+   "description": "Everything for shadowing a doctor in one place: how to find someone, a kind email outline, what to do the day of, and a log for your hours that makes your AMCAS entry so much easier later. Free 2-page printable!"
+  }
+ ]
+}
