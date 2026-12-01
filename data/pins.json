@@ -1621,5 +1621,29 @@
   "expires": null,
   "status": "queued",
   "publish_at": "2026-12-08T20:07:00Z"
+ },
+ {
+  "id": "first-year-med-student-must-haves-7",
+  "post": "first-year-med-student-must-haves",
+  "board": "medlife",
+  "image": "pins/first-year-med-student-must-haves-7.jpg",
+  "title": "What Not to Buy Before Med School Starts (First-Year Tips)",
+  "description": "Hold off on buying every recommended textbook, a premium diagnostic kit, or a big stationery haul before day one! Wait for your school's list, ask a second-year what they actually used, and spend on the things you'll touch every day. Free first-year checklist in the post.",
+  "template": "hook",
+  "expires": null,
+  "status": "queued",
+  "publish_at": "2026-12-11T16:22:00Z"
+ },
+ {
+  "id": "first-year-med-student-must-haves-8",
+  "post": "first-year-med-student-must-haves",
+  "board": "medlife",
+  "image": "pins/first-year-med-student-must-haves-8.jpg",
+  "title": "Med School Study Setup: What's Worth Buying First Year",
+  "description": "The study setup that makes long med school days easier: one device you can mark up slides on, a second monitor, a chair you can sit in for hours, headphones, and Anki set up before your first lecture. Free first-year must-haves checklist from a current med student!",
+  "template": "stack",
+  "expires": null,
+  "status": "queued",
+  "publish_at": "2026-12-13T16:22:00Z"
  }
 ]

@@ -1,0 +1,204 @@
+{
+ "month": "2026-11",
+ "generated": "2026-12-01",
+ "window_days": 30,
+ "pinterest": {
+  "status": "not_read",
+  "reason": "Pinterest analytics are only readable in Dylan's logged-in Chrome. Chrome driving from the cloud thread is banned (2026-10-30) and the one Remote Control session on MSI is used by other threads, so impressions/saves/outbound clicks were not collected this month. Nothing estimated.",
+  "impressions": null,
+  "saves": null,
+  "outbound_clicks": null,
+  "pins": []
+ },
+ "pins_released": {
+  "total": 81,
+  "by_template": {
+   "stack": 14,
+   "fan": 11,
+   "split": 17,
+   "list": 20,
+   "hook": 19
+  },
+  "by_board": {
+   "medschool": 46,
+   "medlife": 30,
+   "residency": 5
+  },
+  "by_post": {
+   "med-school-application-timeline": 5,
+   "how-much-does-it-cost-to-apply-to-med-school": 5,
+   "med-school-weekly-study-schedule": 4,
+   "secondary-essay-prompts-prewriting": 4,
+   "non-traditional-path-to-med-school": 7,
+   "med-school-interview-prep": 6,
+   "first-year-med-student-must-haves": 6,
+   "mcat-study-schedule": 5,
+   "personal-statement-brainstorm": 5,
+   "med-school-exam-week-plan": 5,
+   "residency-application-timeline": 5,
+   "premed-four-year-roadmap": 5,
+   "anki-for-med-school-beginners": 5,
+   "med-school-study-motivation": 4,
+   "med-student-study-space-setup": 4,
+   "med-school-letters-of-recommendation": 3,
+   "med-school-winter-break-plan": 2,
+   "premed-shadowing-guide": 1
+  }
+ },
+ "site_traffic": {
+  "source": "Supabase traffic_summary(30), read 2026-12-01",
+  "totals": {
+   "blog": 135,
+   "atlas": 136
+  },
+  "devices": {
+   "mobile": 57,
+   "desktop": 202,
+   "tablet": 12
+  },
+  "top_pages": [
+   {
+    "site": "atlas",
+    "path": "/",
+    "views": 79
+   },
+   {
+    "site": "blog",
+    "path": "/",
+    "views": 48
+   },
+   {
+    "site": "blog",
+    "path": "/about/",
+    "views": 32
+   },
+   {
+    "site": "atlas",
+    "path": "/secondaries",
+    "views": 13
+   },
+   {
+    "site": "atlas",
+    "path": "/schools/charles-r-drew-university-of-medicine-and-science-college-of-medicine",
+    "views": 10
+   },
+   {
+    "site": "atlas",
+    "path": "/interviews",
+    "views": 7
+   },
+   {
+    "site": "blog",
+    "path": "/applying/",
+    "views": 6
+   },
+   {
+    "site": "blog",
+    "path": "/med-school-weekly-study-schedule/",
+    "views": 5
+   },
+   {
+    "site": "atlas",
+    "path": "/prompts",
+    "views": 4
+   },
+   {
+    "site": "blog",
+    "path": "/med-school-interview-prep/",
+    "views": 4
+   },
+   {
+    "site": "blog",
+    "path": "/first-year-med-student-must-haves/",
+    "views": 4
+   },
+   {
+    "site": "blog",
+    "path": "/non-traditional-path-to-med-school/",
+    "views": 4
+   },
+   {
+    "site": "blog",
+    "path": "/med-school-application-timeline/",
+    "views": 4
+   },
+   {
+    "site": "blog",
+    "path": "/premed-four-year-roadmap/",
+    "views": 3
+   },
+   {
+    "site": "blog",
+    "path": "/residency-application-timeline/",
+    "views": 3
+   }
+  ],
+  "top_sources": [
+   {
+    "site": "blog",
+    "source": "(direct)",
+    "views": 123
+   },
+   {
+    "site": "atlas",
+    "source": "(direct)",
+    "views": 115
+   },
+   {
+    "site": "atlas",
+    "source": "medmapped.com",
+    "views": 20
+   },
+   {
+    "site": "blog",
+    "source": "ig",
+    "views": 6
+   },
+   {
+    "site": "blog",
+    "source": "google.com",
+    "views": 4
+   },
+   {
+    "site": "blog",
+    "source": "lecture-guides.vercel.app",
+    "views": 2
+   },
+   {
+    "site": "atlas",
+    "source": "google.com",
+    "views": 1
+   }
+  ],
+  "note": "Spikes: blog 43 views on 2026-11-05, 23 on 2026-11-27."
+ },
+ "top_posts": [
+  {
+   "post": "med-school-weekly-study-schedule",
+   "views": 5
+  },
+  {
+   "post": "med-school-interview-prep",
+   "views": 4
+  },
+  {
+   "post": "first-year-med-student-must-haves",
+   "views": 4
+  },
+  {
+   "post": "non-traditional-path-to-med-school",
+   "views": 4
+  },
+  {
+   "post": "med-school-application-timeline",
+   "views": 4
+  }
+ ],
+ "design_weights": "unchanged (no per-pin click data)",
+ "content_gaps_added": [
+  "med-school-update-letter-letter-of-intent",
+  "first-year-med-school-spring-semester-reset",
+  "mcat-test-day-checklist",
+  "med-school-study-tips-that-work"
+ ]
+}

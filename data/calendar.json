@@ -574,5 +574,41 @@
   "keyword": "pre med",
   "publish_by": "2026-11-30",
   "status": "published"
+ },
+ {
+  "slug": "med-school-update-letter-letter-of-intent",
+  "title": "Update Letters and Letters of Intent for Med School (Free Template Planner)",
+  "category": "applying",
+  "keyword": "med school",
+  "publish_by": "2026-12-02",
+  "status": "",
+  "note": "Dec-Jan waitlist/hold season; facts only from AAMC + school pages, no invented rules"
+ },
+ {
+  "slug": "first-year-med-school-spring-semester-reset",
+  "title": "Starting Spring Semester of M1 (Reset Planner)",
+  "category": "med-school",
+  "keyword": "med student",
+  "publish_by": "2026-12-04",
+  "status": "",
+  "note": "post-winter-break life/study; Pinterest 'study schedule'/'study tips' demand"
+ },
+ {
+  "slug": "mcat-test-day-checklist",
+  "title": "MCAT Test Day Checklist (What to Bring + Night-Before Plan)",
+  "category": "applying",
+  "keyword": "mcat",
+  "publish_by": "2026-12-07",
+  "status": "",
+  "note": "rules only from AAMC MCAT Essentials for the 2027 testing year"
+ },
+ {
+  "slug": "med-school-study-tips-that-work",
+  "title": "Med School Study Tips That Actually Work (Free Habit Tracker)",
+  "category": "med-school",
+  "keyword": "study tips",
+  "publish_by": "2026-12-09",
+  "status": "",
+  "note": "'study tips' avg 65 on Pinterest Trends, no post targets it directly"
  }
 ]
