@@ -1645,5 +1645,53 @@
   "expires": null,
   "status": "queued",
   "publish_at": "2026-12-13T16:22:00Z"
+ },
+ {
+  "id": "med-school-update-letter-letter-of-intent-1",
+  "post": "med-school-update-letter-letter-of-intent",
+  "board": "medschool",
+  "image": "pins/med-school-update-letter-letter-of-intent-1.jpg",
+  "title": "Med School Update Letter vs. Letter of Intent (Free Planner)",
+  "description": "Waiting on med schools is so hard! Here's the difference between an update letter, a letter of interest and a letter of intent, how to check each school's rules first, simple outlines for each, and a free 2-page planner to track what you send.",
+  "template": "list",
+  "expires": null,
+  "status": "queued",
+  "publish_at": "2026-12-02T20:07:00Z"
+ },
+ {
+  "id": "med-school-update-letter-letter-of-intent-2",
+  "post": "med-school-update-letter-letter-of-intent",
+  "board": "medschool",
+  "image": "pins/med-school-update-letter-letter-of-intent-2.jpg",
+  "title": "Letter of Intent for Med School: The One Rule to Know",
+  "description": "A letter of intent says you will attend if accepted, so it goes to one school only, and only if that school accepts them. Not sure? A letter of interest is the kinder, safer choice. Free planner with outlines for both!",
+  "template": "hook",
+  "expires": null,
+  "status": "queued",
+  "publish_at": "2026-12-04T20:07:00Z"
+ },
+ {
+  "id": "med-school-update-letter-letter-of-intent-3",
+  "post": "med-school-update-letter-letter-of-intent",
+  "board": "medschool",
+  "image": "pins/med-school-update-letter-letter-of-intent-3.jpg",
+  "title": "Med School Waitlist and Hold Planner: Update Letters + Intent",
+  "description": "A free printable for the waiting part of the med school cycle: how to check each school's rules, which letter to send, what news is worth an update, and the AAMC's April 15 and April 30 steps to know. Made by a current med student.",
+  "template": "split",
+  "expires": null,
+  "status": "queued",
+  "publish_at": "2026-12-06T20:07:00Z"
+ },
+ {
+  "id": "med-school-update-letter-letter-of-intent-4",
+  "post": "med-school-update-letter-letter-of-intent",
+  "board": "medschool",
+  "image": "pins/med-school-update-letter-letter-of-intent-4.jpg",
+  "title": "Med School Update Letter Outline + Tracker (Free Printable)",
+  "description": "Simple outlines for a med school update letter and a letter of intent, a before-you-send checklist, and a tracker for every school, letter type and date sent. You've got this, and the waiting won't last forever!",
+  "template": "stack",
+  "expires": null,
+  "status": "queued",
+  "publish_at": "2026-12-08T20:07:00Z"
  }
 ]

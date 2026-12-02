@@ -1,0 +1,202 @@
+{
+ "slug": "med-school-update-letter-letter-of-intent",
+ "title": "Update Letters + Letters of Intent",
+ "subtitle": "check, plan, send, track",
+ "theme": "med",
+ "type": "list",
+ "board": "medschool",
+ "checkbox": true,
+ "site_label": "med mapped",
+ "pages": [
+  {
+   "title": "Before you write anything",
+   "note": "Every school handles these differently, and some don't want them at all. Check each school's own instructions first. The April 15 and April 30 steps are from the AAMC's Application and Acceptance Protocols for Applicants; confirm the dates for your cycle.",
+   "sections": [
+    {
+     "h": "Check each school's rules",
+     "items": [
+      "Read the school's emails and portal messages",
+      "Look for update or letter guidance in MSAR",
+      "Note schools that say no extra materials",
+      "Note how they want it sent (portal or email)",
+      "Ask your prehealth advisor if you're unsure"
+     ]
+    },
+    {
+     "h": "Know which letter you're writing",
+     "items": [
+      "Update letter: new, real news since you applied",
+      "Letter of interest: you'd love to attend (any school)",
+      "Letter of intent: you WILL attend if accepted",
+      "A letter of intent goes to ONE school only",
+      "Only send intent if you're truly sure"
+     ]
+    },
+    {
+     "h": "Is my news worth an update?",
+     "items": [
+      "New grades or a finished degree",
+      "A publication, poster or presentation",
+      "A new role, award or big milestone",
+      "Meaningful new hours (clinical, service)",
+      "Not worth it: tiny changes or repeats"
+     ]
+    },
+    {
+     "h": "Timing to keep in mind",
+     "items": [
+      "Follow each school's timeline first",
+      "Update letters: when you have real news",
+      "Intent letters: often after an interview or waitlist",
+      "Apr 15 (AAMC): hold 3 or fewer acceptances",
+      "Apr 30 (AAMC): choose one, withdraw the rest"
+     ]
+    },
+    {
+     "h": "Schools to check",
+     "items": [
+      "",
+      "",
+      "",
+      "",
+      ""
+     ]
+    },
+    {
+     "h": "My first choice (letter of intent: one school only)",
+     "items": [
+      "",
+      ""
+     ]
+    },
+    {
+     "h": "Questions for my prehealth advisor",
+     "items": [
+      "Does this school accept update letters?",
+      "Is my news big enough to share?",
+      "",
+      "",
+      ""
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Write it, send it, track it",
+   "sections": [
+    {
+     "h": "Update letter outline",
+     "items": [
+      "Short thank-you and your continued interest",
+      "Your news, in plain specific sentences",
+      "Why it matters for you as a future doctor",
+      "One line on why this school still fits",
+      "Keep it to one page or less"
+     ]
+    },
+    {
+     "h": "Letter of intent outline",
+     "items": [
+      "Say clearly: if accepted, I will attend",
+      "Specific reasons this school is my first choice",
+      "Any brief, real update since my interview",
+      "A warm thank-you, no pressure or demands"
+     ]
+    },
+    {
+     "h": "Before you hit send",
+     "items": [
+      "School name right everywhere (check twice!)",
+      "Sent the way the school asked",
+      "No repeats of what's already in my file",
+      "A trusted reader looked it over"
+     ]
+    },
+    {
+     "h": "After you send",
+     "items": [
+      "Keep checking email and portals often",
+      "Keep my contact info current with AMCAS",
+      "Withdraw promptly from schools I won't attend",
+      "Be patient: waitlists move on their own time"
+     ]
+    },
+    {
+     "h": "My tracker (school · letter type · date sent)",
+     "items": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ]
+    },
+    {
+     "h": "My news to share",
+     "items": [
+      "",
+      "",
+      "",
+      ""
+     ]
+    },
+    {
+     "h": "Taking care of me while I wait",
+     "items": [
+      "Set times to check email (not all day!)",
+      "One thing each week that isn't applications",
+      "Someone I can vent to: ____________",
+      "Celebrate how far I've already come"
+     ]
+    }
+   ]
+  }
+ ],
+ "pins": [
+  {
+   "template": "list",
+   "headline": "Update letters vs. letters of intent",
+   "kicker": "Free printable planner",
+   "items": [
+    "Check each school's rules first",
+    "Update letter = real new news",
+    "Letter of intent = one school only",
+    "Send it the way they ask",
+    "Track every letter you send"
+   ],
+   "title": "Med School Update Letter vs. Letter of Intent (Free Planner)",
+   "description": "Waiting on med schools is so hard! Here's the difference between an update letter, a letter of interest and a letter of intent, how to check each school's rules first, simple outlines for each, and a free 2-page planner to track what you send."
+  },
+  {
+   "template": "hook",
+   "kicker": "Letter of intent rule",
+   "quote": "A letter of intent goes to one school only",
+   "headline": "Only if you'd truly go",
+   "sub": "Update letters + letters of intent guide",
+   "title": "Letter of Intent for Med School: The One Rule to Know",
+   "description": "A letter of intent says you will attend if accepted, so it goes to one school only, and only if that school accepts them. Not sure? A letter of interest is the kinder, safer choice. Free planner with outlines for both!"
+  },
+  {
+   "template": "split",
+   "headline": "Waiting on med schools?",
+   "kicker": "Free 2-page planner",
+   "sub": "Check the rules, pick the right letter, and keep it short.",
+   "page": 1,
+   "title": "Med School Waitlist and Hold Planner: Update Letters + Intent",
+   "description": "A free printable for the waiting part of the med school cycle: how to check each school's rules, which letter to send, what news is worth an update, and the AAMC's April 15 and April 30 steps to know. Made by a current med student."
+  },
+  {
+   "template": "stack",
+   "headline": "Your update letter, outlined",
+   "kicker": "Free printable",
+   "page": 2,
+   "title": "Med School Update Letter Outline + Tracker (Free Printable)",
+   "description": "Simple outlines for a med school update letter and a letter of intent, a before-you-send checklist, and a tracker for every school, letter type and date sent. You've got this, and the waiting won't last forever!"
+  }
+ ]
+}
