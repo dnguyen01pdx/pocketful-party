@@ -1,7 +1,7 @@
 ---
 title: Med School Update Letters and Letters of Intent (Free Planner + Outlines)
 date: 2026-12-02T18:40:00Z
-description: The difference between a med school update letter, a letter of interest and a letter of intent, when each makes sense, simple outlines, and a free 2-page planner.
+description: Update letter, letter of interest or letter of intent? When each makes sense for med school, simple outlines, and a free 2-page planner.
 keyword: med school
 category: applying
 season_label: Applying · update letters
