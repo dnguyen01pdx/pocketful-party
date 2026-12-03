@@ -1693,5 +1693,29 @@
   "expires": null,
   "status": "queued",
   "publish_at": "2026-12-08T20:07:00Z"
+ },
+ {
+  "id": "med-school-exam-week-plan-6",
+  "post": "med-school-exam-week-plan",
+  "board": "medlife",
+  "image": "pins/med-school-exam-week-plan-6.jpg",
+  "title": "The Last 2 Days Before a Med School Exam: Go Lighter",
+  "description": "The two days before a block exam are for a light review of your weak topics and miss log, checking the logistics, and getting real sleep, not cramming brand-new material. You've already done the work! Free 2-week exam countdown and miss log in the post.",
+  "template": "hook",
+  "expires": null,
+  "status": "queued",
+  "publish_at": "2026-12-05T16:22:00Z"
+ },
+ {
+  "id": "med-school-exam-week-plan-7",
+  "post": "med-school-exam-week-plan",
+  "board": "medlife",
+  "image": "pins/med-school-exam-week-plan-7.jpg",
+  "title": "Med School Finals Study Plan: A 2-Week Countdown (Free Printable)",
+  "description": "Exams before winter break? Here's a calm 2-week plan from a fellow med student: finish new material by day 8, start small question blocks, keep your reviews going, review every miss, and go lighter the last two days. Free countdown grid and miss log!",
+  "template": "list",
+  "expires": null,
+  "status": "queued",
+  "publish_at": "2026-12-13T15:37:00Z"
  }
 ]
