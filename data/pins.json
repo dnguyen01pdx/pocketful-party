@@ -1717,5 +1717,53 @@
   "expires": null,
   "status": "queued",
   "publish_at": "2026-12-13T15:37:00Z"
+ },
+ {
+  "id": "first-year-med-school-spring-semester-reset-1",
+  "post": "first-year-med-school-spring-semester-reset",
+  "board": "medlife",
+  "image": "pins/first-year-med-school-spring-semester-reset-1.jpg",
+  "title": "Spring Semester of First Year Med School: A Gentle Reset (Free Planner)",
+  "description": "You made it through your first semester of med school! Before spring starts, look back kindly, keep what's working, change only one or two things, plan week one gently, and find your support early. Free one-page reset planner from a fellow first-year.",
+  "template": "list",
+  "expires": null,
+  "status": "queued",
+  "publish_at": "2026-12-04T20:07:00Z"
+ },
+ {
+  "id": "first-year-med-school-spring-semester-reset-2",
+  "post": "first-year-med-school-spring-semester-reset",
+  "board": "medlife",
+  "image": "pins/first-year-med-school-spring-semester-reset-2.jpg",
+  "title": "Med School Second Semester Tip: Don't Overhaul Everything",
+  "description": "Rebuilding your whole study system over winter break is tempting, but a lot of upperclassmen say small changes work better. Keep what worked, change one or two things, and start one new habit. Free spring semester reset planner!",
+  "template": "hook",
+  "expires": null,
+  "status": "queued",
+  "publish_at": "2026-12-06T20:07:00Z"
+ },
+ {
+  "id": "first-year-med-school-spring-semester-reset-3",
+  "post": "first-year-med-school-spring-semester-reset",
+  "board": "medlife",
+  "image": "pins/first-year-med-school-spring-semester-reset-3.jpg",
+  "title": "Keep, Change, Start: A Spring Semester Reset for Med Students",
+  "description": "A free one-page planner for the start of spring semester: an honest look back, what to keep, change and start, a study system check, a calm week one plan, life outside medicine, and the support you can lean on.",
+  "template": "split",
+  "expires": null,
+  "status": "queued",
+  "publish_at": "2026-12-08T20:07:00Z"
+ },
+ {
+  "id": "first-year-med-school-spring-semester-reset-4",
+  "post": "first-year-med-school-spring-semester-reset",
+  "board": "medlife",
+  "image": "pins/first-year-med-school-spring-semester-reset-4.jpg",
+  "title": "First Year Med School Spring Semester Planner (Free Printable)",
+  "description": "Start spring semester with a plan you actually like: every exam on one calendar, reviews and practice questions mapped out, a stop time for each day, and room for sleep, people and fun. Free printable from a current med student!",
+  "template": "stack",
+  "expires": null,
+  "status": "queued",
+  "publish_at": "2026-12-10T20:07:00Z"
  }
 ]

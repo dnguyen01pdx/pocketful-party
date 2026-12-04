@@ -1,0 +1,70 @@
+{
+ "slug": "first-year-med-school-spring-semester-reset",
+ "title": "Spring Semester Reset",
+ "subtitle": "keep, change, start",
+ "theme": "study",
+ "type": "list",
+ "board": "medlife",
+ "checkbox": true,
+ "site_label": "med mapped",
+ "pages": [
+  {
+   "title": "My spring semester reset",
+   "note": "Do this once, with a cup of something warm, in the last few days of break. Be honest and kind: you just finished a whole semester of med school!",
+   "sections": [
+    {"h": "Look back (no judgment)", "items": [
+     "One thing that worked better than I expected",
+     "One thing that drained me more than it helped",
+     "Where I lost the most time",
+     "The exam that went best, and why"
+    ]},
+    {"h": "Keep (what's working)", "items": ["", "", ""]},
+    {"h": "Change (one or two things only)", "items": ["", ""]},
+    {"h": "Start (one new habit)", "items": ["", ""]},
+    {"h": "Study system check", "items": [
+     "Daily reviews: when, and how long",
+     "Practice questions: how many, which days",
+     "Lectures: live, recorded, or a mix",
+     "Review every miss, not just the score",
+     "Ask an M2 what they'd do this spring"
+    ]},
+    {"h": "Week one plan", "items": [
+     "Put every exam date on one calendar",
+     "Set new cards back up slowly",
+     "Plan a stop time for each study day",
+     "Pick one easy first task for day one"
+    ]},
+    {"h": "Life outside medicine", "items": [
+     "Sleep: my bedtime goal",
+     "Movement: when it fits in my week",
+     "People: who I'll check in with",
+     "One thing just for fun each week"
+    ]},
+    {"h": "Support I can use", "items": [
+     "My school's learning or academic support",
+     "My advisor or a faculty mentor",
+     "Counseling or wellness services",
+     "A study buddy or small group"
+    ]},
+    {"h": "A note to myself for the hard weeks", "items": ["", ""]}
+   ]
+  }
+ ],
+ "pins": [
+  {"template": "list", "headline": "Reset for spring semester of M1", "kicker": "Free printable planner",
+   "items": ["Look back without judgment", "Keep what's working", "Change one or two things", "Plan week one gently", "Line up your support early"],
+   "title": "Spring Semester of First Year Med School: A Gentle Reset (Free Planner)",
+   "description": "You made it through your first semester of med school! Before spring starts, look back kindly, keep what's working, change only one or two things, plan week one gently, and find your support early. Free one-page reset planner from a fellow first-year."},
+  {"template": "hook", "kicker": "Spring semester tip", "quote": "Change one or two things, not everything",
+   "headline": "Small tweaks beat a total overhaul", "sub": "M1 spring semester reset + free planner",
+   "title": "Med School Second Semester Tip: Don't Overhaul Everything",
+   "description": "Rebuilding your whole study system over winter break is tempting, but a lot of upperclassmen say small changes work better. Keep what worked, change one or two things, and start one new habit. Free spring semester reset planner!"},
+  {"template": "split", "headline": "Keep, change, start", "kicker": "Free 1-page planner",
+   "sub": "A gentle spring semester reset for first-year med students.", "page": 1,
+   "title": "Keep, Change, Start: A Spring Semester Reset for Med Students",
+   "description": "A free one-page planner for the start of spring semester: an honest look back, what to keep, change and start, a study system check, a calm week one plan, life outside medicine, and the support you can lean on."},
+  {"template": "stack", "headline": "Your M1 spring semester plan", "kicker": "Free printable", "page": 1,
+   "title": "First Year Med School Spring Semester Planner (Free Printable)",
+   "description": "Start spring semester with a plan you actually like: every exam on one calendar, reviews and practice questions mapped out, a stop time for each day, and room for sleep, people and fun. Free printable from a current med student!"}
+ ]
+}
