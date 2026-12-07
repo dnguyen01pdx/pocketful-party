@@ -1,0 +1,198 @@
+{
+ "slug": "mcat-test-day-checklist",
+ "title": "MCAT Test Day Checklist",
+ "subtitle": "week before to walk out",
+ "theme": "med-blue",
+ "type": "list",
+ "board": "medschool",
+ "checkbox": true,
+ "site_label": "med mapped",
+ "pages": [
+  {
+   "title": "The week before and the night before",
+   "note": "Rules here are from the AAMC's MCAT test day pages for the 2027 testing year (MCAT Essentials, effective October 2026). Read the full MCAT Essentials yourself and confirm everything for your test date.",
+   "sections": [
+    {
+     "h": "One week out: check the boring stuff",
+     "items": [
+      "My ID's name EXACTLY matches my MCAT registration",
+      "My ID is government-issued, unexpired, with my photo",
+      "Fix any name mismatch in MCAT Registration now",
+      "Read the MCAT Essentials test day rules",
+      "Look up the test center address and parking",
+      "Do a practice drive at the same time of day"
+     ]
+    },
+    {
+     "h": "Practice like it's the real thing",
+     "items": [
+      "One full-length at my real start time",
+      "Eat the same breakfast and snacks I'll bring",
+      "Practice using all three breaks",
+      "Try foam earplugs once (the center provides them)"
+     ]
+    },
+    {
+     "h": "The night before",
+     "items": [
+      "Light review only, no new full-length",
+      "Pack my bag (see the list below)",
+      "Set two alarms",
+      "Plan what I'll do after the exam",
+      "Phone away and bed at a normal time"
+     ]
+    },
+    {
+     "h": "Pack for my locker",
+     "items": [
+      "Valid photo ID",
+      "Snacks: some quick energy, some that last",
+      "Lunch for the 30-minute break",
+      "Water and any medication I need",
+      "A layer, since test rooms can be cold",
+      "Car keys (phone stays in the car or at home)"
+     ]
+    },
+    {
+     "h": "My test day details",
+     "items": [
+      "Test date and start time: ____________",
+      "Center address: ____________",
+      "Leave home by: ____________",
+      "",
+      ""
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Test day and after",
+   "sections": [
+    {
+     "h": "Morning of",
+     "items": [
+      "Eat my practiced breakfast",
+      "Leave early, with extra time for traffic",
+      "ID in my pocket, phone left behind",
+      "A few deep breaths in the parking lot"
+     ]
+    },
+    {
+     "h": "Check-in (per the AAMC)",
+     "items": [
+      "Sign in with the Test Administrator",
+      "Show my valid ID",
+      "Palm scan and test-day photo",
+      "Bag goes in the provided storage"
+     ]
+    },
+    {
+     "h": "In the testing room",
+     "items": [
+      "Only ID, the center's noteboard and marker",
+      "The center's storage key and foam earplugs",
+      "Everything else stays in my locker"
+     ]
+    },
+    {
+     "h": "Breaks: two 10-minute + one 30-minute",
+     "items": [
+      "Take every break, even when I feel fine",
+      "Food, water and medication only from my locker",
+      "Never touch my phone (even holding it counts)",
+      "Don't leave the testing center",
+      "Leave time to check back into the room"
+     ]
+    },
+    {
+     "h": "Between sections",
+     "items": [
+      "Let the last section go; it's done",
+      "Snack, stretch, restroom, water",
+      "One calm sentence I'll tell myself: ________"
+     ]
+    },
+    {
+     "h": "After",
+     "items": [
+      "Celebrate! You finished the MCAT!",
+      "Don't replay questions with friends",
+      "Scores come 30-35 days after the exam (AAMC)",
+      "Put my score release date on my calendar"
+     ]
+    },
+    {
+     "h": "My snack plan per break",
+     "items": [
+      "Break 1 (10 min):",
+      "Break 2 (30 min):",
+      "Break 3 (10 min):",
+      ""
+     ]
+    },
+    {
+     "h": "Score release + what's next",
+     "items": [
+      "My score release date (30-35 days out):",
+      "Something fun I'm doing this week:",
+      ""
+     ]
+    }
+   ]
+  }
+ ],
+ "pins": [
+  {
+   "template": "list",
+   "headline": "MCAT test day checklist",
+   "kicker": "Free printable checklist",
+   "items": [
+    "ID name matches registration",
+    "Practice your real start time",
+    "Pack snacks, lunch and water",
+    "Take all three breaks",
+    "Phone stays out of reach"
+   ],
+   "title": "MCAT Test Day Checklist: What to Bring and What to Expect (Free)",
+   "description": "Your MCAT is coming and you've got this! Check that your ID name matches your registration, practice at your real start time, pack snacks and lunch for your locker, take every break and keep your phone out of reach. Free 2-page test day checklist with rules from the AAMC's 2027 MCAT Essentials."
+  },
+  {
+   "template": "hook",
+   "kicker": "MCAT test day rule",
+   "quote": "Your ID name must exactly match your registration",
+   "headline": "Check it a week early",
+   "sub": "MCAT test day checklist + free printable",
+   "title": "MCAT Test Day: The ID Rule That Trips People Up",
+   "description": "Per the AAMC, the first and last name on your government-issued ID must exactly match your MCAT registration, or you won't be admitted. Check yours a week early! Plus what to pack, how breaks work, and a free test day checklist."
+  },
+  {
+   "template": "split",
+   "headline": "The night before your MCAT",
+   "kicker": "Free 2-page checklist",
+   "sub": "Light review, pack your bag, set two alarms, and sleep.",
+   "page": 1,
+   "title": "Night Before the MCAT: A Calm Checklist (Free Printable)",
+   "description": "What to do the week before and the night before the MCAT: check your ID, do a practice drive, rehearse your real start time and snacks, pack your locker bag, and go to bed at a normal time. Free printable from a current med student!"
+  },
+  {
+   "template": "stack",
+   "headline": "MCAT breaks, mapped out",
+   "kicker": "Free printable",
+   "page": 2,
+   "title": "MCAT Breaks and Check-In: What to Expect on Test Day",
+   "description": "The MCAT has two 10-minute breaks and one 30-minute break (per the AAMC). Take them all, eat from your locker, never touch your phone, and don't leave the test center. Check-in includes a palm scan and photo. Free test day checklist!"
+  },
+  {
+   "template": "fan",
+   "headline": "MCAT test day, mapped out",
+   "kicker": "2 page printable · free",
+   "sub": "Week before, night before, test day, after",
+   "pages": [
+    1,
+    2
+   ],
+   "title": "MCAT Test Day Checklist + Night Before Plan (Free Printable)",
+   "description": "Everything for MCAT test day on two pages: the week-before checks, practice runs, a locker packing list, check-in steps, break rules, and what to do after (celebrate!). Rules from the AAMC's 2027 MCAT Essentials. You've got this!"
+  }
+ ]
+}

@@ -1765,5 +1765,65 @@
   "expires": null,
   "status": "queued",
   "publish_at": "2026-12-10T20:07:00Z"
+ },
+ {
+  "id": "mcat-test-day-checklist-1",
+  "post": "mcat-test-day-checklist",
+  "board": "medschool",
+  "image": "pins/mcat-test-day-checklist-1.jpg",
+  "title": "MCAT Test Day Checklist: What to Bring and What to Expect (Free)",
+  "description": "Your MCAT is coming and you've got this! Check that your ID name matches your registration, practice at your real start time, pack snacks and lunch for your locker, take every break and keep your phone out of reach. Free 2-page test day checklist with rules from the AAMC's 2027 MCAT Essentials.",
+  "template": "list",
+  "expires": null,
+  "status": "queued",
+  "publish_at": "2026-12-07T20:07:00Z"
+ },
+ {
+  "id": "mcat-test-day-checklist-2",
+  "post": "mcat-test-day-checklist",
+  "board": "medschool",
+  "image": "pins/mcat-test-day-checklist-2.jpg",
+  "title": "MCAT Test Day: The ID Rule That Trips People Up",
+  "description": "Per the AAMC, the first and last name on your government-issued ID must exactly match your MCAT registration, or you won't be admitted. Check yours a week early! Plus what to pack, how breaks work, and a free test day checklist.",
+  "template": "hook",
+  "expires": null,
+  "status": "queued",
+  "publish_at": "2026-12-09T20:07:00Z"
+ },
+ {
+  "id": "mcat-test-day-checklist-3",
+  "post": "mcat-test-day-checklist",
+  "board": "medschool",
+  "image": "pins/mcat-test-day-checklist-3.jpg",
+  "title": "Night Before the MCAT: A Calm Checklist (Free Printable)",
+  "description": "What to do the week before and the night before the MCAT: check your ID, do a practice drive, rehearse your real start time and snacks, pack your locker bag, and go to bed at a normal time. Free printable from a current med student!",
+  "template": "split",
+  "expires": null,
+  "status": "queued",
+  "publish_at": "2026-12-11T20:07:00Z"
+ },
+ {
+  "id": "mcat-test-day-checklist-4",
+  "post": "mcat-test-day-checklist",
+  "board": "medschool",
+  "image": "pins/mcat-test-day-checklist-4.jpg",
+  "title": "MCAT Breaks and Check-In: What to Expect on Test Day",
+  "description": "The MCAT has two 10-minute breaks and one 30-minute break (per the AAMC). Take them all, eat from your locker, never touch your phone, and don't leave the test center. Check-in includes a palm scan and photo. Free test day checklist!",
+  "template": "stack",
+  "expires": null,
+  "status": "queued",
+  "publish_at": "2026-12-13T20:07:00Z"
+ },
+ {
+  "id": "mcat-test-day-checklist-5",
+  "post": "mcat-test-day-checklist",
+  "board": "medschool",
+  "image": "pins/mcat-test-day-checklist-5.jpg",
+  "title": "MCAT Test Day Checklist + Night Before Plan (Free Printable)",
+  "description": "Everything for MCAT test day on two pages: the week-before checks, practice runs, a locker packing list, check-in steps, break rules, and what to do after (celebrate!). Rules from the AAMC's 2027 MCAT Essentials. You've got this!",
+  "template": "fan",
+  "expires": null,
+  "status": "queued",
+  "publish_at": "2026-12-15T20:07:00Z"
  }
 ]
