@@ -154,6 +154,26 @@
    "page": 1,
    "title": "How to Adjust Your Med School Study Plan for Exam Week",
    "description": "In the last week or two before a block exam, shift the balance: fewer new flashcards, more practice questions, and a review pass on the topics you keep missing. Don't drop your daily reviews, or you'll come back to a mountain! Free weekly study planner in the post."
+  },
+  {
+   "template": "stack",
+   "headline": "Plan the fixed stuff first",
+   "kicker": "New semester study schedule",
+   "page": 1,
+   "title": "How to Build a Med School Study Schedule for a New Semester",
+   "description": "Starting a new block or semester? Block out what can't move first: required sessions, exams, sleep and one thing that isn't medicine. Whatever's left is your study time! Free printable weekly planner."
+  },
+  {
+   "template": "fan",
+   "headline": "A fresh week, mapped out",
+   "kicker": "Free weekly study planner",
+   "sub": "Seven-day grid + Sunday planning page",
+   "pages": [
+    2,
+    1
+   ],
+   "title": "Free Weekly Study Planner for Med Students (Printable)",
+   "description": "A free printable weekly planner for med students: a seven-day grid for reviews, lectures and a question block, plus a Sunday page to plan exams and weak topics. Print one every week of the new semester!"
   }
  ]
 }

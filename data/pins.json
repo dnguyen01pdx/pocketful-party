@@ -1825,5 +1825,29 @@
   "expires": null,
   "status": "queued",
   "publish_at": "2026-12-15T20:07:00Z"
+ },
+ {
+  "id": "med-school-weekly-study-schedule-9",
+  "post": "med-school-weekly-study-schedule",
+  "board": "medlife",
+  "image": "pins/med-school-weekly-study-schedule-9.jpg",
+  "title": "How to Build a Med School Study Schedule for a New Semester",
+  "description": "Starting a new block or semester? Block out what can't move first: required sessions, exams, sleep and one thing that isn't medicine. Whatever's left is your study time! Free printable weekly planner.",
+  "template": "stack",
+  "expires": null,
+  "status": "queued",
+  "publish_at": "2026-12-14T16:37:00Z"
+ },
+ {
+  "id": "med-school-weekly-study-schedule-10",
+  "post": "med-school-weekly-study-schedule",
+  "board": "medlife",
+  "image": "pins/med-school-weekly-study-schedule-10.jpg",
+  "title": "Free Weekly Study Planner for Med Students (Printable)",
+  "description": "A free printable weekly planner for med students: a seven-day grid for reviews, lectures and a question block, plus a Sunday page to plan exams and weak topics. Print one every week of the new semester!",
+  "template": "fan",
+  "expires": null,
+  "status": "queued",
+  "publish_at": "2026-12-16T16:37:00Z"
  }
 ]
