@@ -610,5 +610,32 @@
   "publish_by": "2026-12-09",
   "status": "published",
   "note": "'study tips' avg 65 on Pinterest Trends, no post targets it directly"
+ },
+ {
+  "slug": "gifts-for-med-students",
+  "title": "Gifts for Med Students They'll Actually Use (Free Gift Planner)",
+  "category": "med-school",
+  "keyword": "med student",
+  "publish_by": "2026-12-11",
+  "status": "",
+  "note": "Dec gift season; 'med student' avg 59. No affiliate links unless Dylan approves a program; no product prices invented"
+ },
+ {
+  "slug": "how-to-build-med-school-list",
+  "title": "How to Build Your Med School List (Free School List Worksheet)",
+  "category": "applying",
+  "keyword": "med school",
+  "publish_by": "2026-12-14",
+  "status": "",
+  "note": "for next-cycle applicants; facts only from AAMC MSAR/AMCAS pages, name the cycle; links med-tracker"
+ },
+ {
+  "slug": "premed-winter-break-checklist",
+  "title": "Premed Winter Break Checklist (Free Printable)",
+  "category": "applying",
+  "keyword": "pre med",
+  "publish_by": "2026-12-16",
+  "status": "",
+  "note": "'pre med' avg 40 steady; hours, letters, MCAT plan, shadowing asks; official facts only"
  }
 ]
