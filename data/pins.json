@@ -1849,5 +1849,65 @@
   "expires": null,
   "status": "queued",
   "publish_at": "2026-12-16T16:37:00Z"
+ },
+ {
+  "id": "med-school-study-tips-that-work-1",
+  "post": "med-school-study-tips-that-work",
+  "board": "medlife",
+  "image": "pins/med-school-study-tips-that-work-1.jpg",
+  "title": "Med School Study Tips That Actually Work",
+  "description": "The med school study tips that keep coming up from people a year ahead, backed by learning research: quiz yourself, space it out, start questions early, mix topics and keep a stop time. Free habit tracker!",
+  "template": "list",
+  "expires": null,
+  "status": "queued",
+  "publish_at": "2026-12-09T20:07:00Z"
+ },
+ {
+  "id": "med-school-study-tips-that-work-2",
+  "post": "med-school-study-tips-that-work",
+  "board": "medlife",
+  "image": "pins/med-school-study-tips-that-work-2.jpg",
+  "title": "Rereading vs Active Recall: A Med School Study Tip",
+  "description": "A big 2013 review of learning techniques rated practice testing and spaced practice as the most useful, and rereading and highlighting as low utility. Here's how to swap one passive habit for an active one. Free tracker!",
+  "template": "hook",
+  "expires": null,
+  "status": "queued",
+  "publish_at": "2026-12-11T20:07:00Z"
+ },
+ {
+  "id": "med-school-study-tips-that-work-3",
+  "post": "med-school-study-tips-that-work",
+  "board": "medlife",
+  "image": "pins/med-school-study-tips-that-work-3.jpg",
+  "title": "Free Study Habit Tracker for Med Students (Printable)",
+  "description": "A free two-week study habit tracker for med students: reviews, active recall, questions, mixed topics, stop time, sleep and time outside medicine. Plus a one-page plan to swap passive habits for active ones!",
+  "template": "split",
+  "expires": null,
+  "status": "queued",
+  "publish_at": "2026-12-13T20:07:00Z"
+ },
+ {
+  "id": "med-school-study-tips-that-work-4",
+  "post": "med-school-study-tips-that-work",
+  "board": "medlife",
+  "image": "pins/med-school-study-tips-that-work-4.jpg",
+  "title": "How to Study Smarter in Med School (Free Planner)",
+  "description": "Pick one main resource per subject, plan your questions, set a stop time and ask an upperclassman what worked. A simple study tips plan for first-year med students, free to print!",
+  "template": "stack",
+  "expires": null,
+  "status": "queued",
+  "publish_at": "2026-12-15T20:07:00Z"
+ },
+ {
+  "id": "med-school-study-tips-that-work-5",
+  "post": "med-school-study-tips-that-work",
+  "board": "medlife",
+  "image": "pins/med-school-study-tips-that-work-5.jpg",
+  "title": "Med School Study Habit Tracker Printable",
+  "description": "Print a two-week study habit tracker and a study tips plan for med school. Check off reviews, questions, recall and sleep, then pick one habit to work on next. Free PDF, enjoy!",
+  "template": "fan",
+  "expires": null,
+  "status": "queued",
+  "publish_at": "2026-12-17T20:07:00Z"
  }
 ]

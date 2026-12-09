@@ -1,0 +1,166 @@
+{
+ "slug": "med-school-study-tips-that-work",
+ "title": "Study Habit Tracker",
+ "subtitle": "two weeks, med school edition",
+ "theme": "med",
+ "type": "grid",
+ "board": "medlife",
+ "site_label": "med mapped",
+ "cols": [
+  "M",
+  "T",
+  "W",
+  "T",
+  "F",
+  "S",
+  "S",
+  "M",
+  "T",
+  "W",
+  "T",
+  "F",
+  "S",
+  "S"
+ ],
+ "rows": [
+  "Reviews done",
+  "Recall before notes",
+  "Some questions",
+  "Mixed topics",
+  "Explained it out loud",
+  "Stopped on time",
+  "7+ hours of sleep",
+  "Moved my body",
+  "Not-medicine time"
+ ],
+ "row_h": "0.74in",
+ "note": "Check a box when it happens. Missing a day is normal! Look for the rows that stay empty two weeks in a row: that's the one habit to work on next.",
+ "after": {
+  "title": "My study tips plan",
+  "note": "Fill this in once, then check back every two weeks when you print a new tracker.",
+  "sections": [
+   {
+    "h": "Swap passive for active",
+    "items": [
+     "Something I reread or highlight a lot:",
+     "What I'll do instead (quiz myself, questions, explain it):",
+     ""
+    ]
+   },
+   {
+    "h": "My one main resource per subject",
+    "items": [
+     "",
+     "",
+     ""
+    ]
+   },
+   {
+    "h": "Questions plan",
+    "items": [
+     "Question source:",
+     "When in the week:",
+     "Where I log misses:"
+    ]
+   },
+   {
+    "h": "My daily stop time + bedtime",
+    "items": [
+     "Stop studying by:",
+     "Lights out by:"
+    ]
+   },
+   {
+    "h": "Upperclassmen to ask",
+    "items": [
+     "Name + what I'll ask:",
+     ""
+    ]
+   },
+   {
+    "h": "Mix it up",
+    "items": [
+     "Two topics I'll practice together:",
+     "Old topic to sneak into this week:"
+    ]
+   },
+   {
+    "h": "Study buddy or group (for review, not first learning)",
+    "items": [
+     "Who:",
+     "When we'll quiz each other:"
+    ]
+   },
+   {
+    "h": "When a week goes sideways",
+    "items": [
+     "The smallest version of my day (reviews + sleep):",
+     "Who I can text:",
+     "Where to get help at my school:"
+    ]
+   },
+   {
+    "h": "Two-week check-in",
+    "items": [
+     "Emptiest row and why:",
+     "One habit to focus on next:",
+     "Something that went better than I expected:"
+    ]
+   }
+  ]
+ },
+ "pins": [
+  {
+   "template": "list",
+   "headline": "Study tips that actually work",
+   "kicker": "Med school study tips",
+   "items": [
+    "Quiz yourself before rereading",
+    "Space out your reviews",
+    "Start questions early",
+    "Mix topics together",
+    "Stop at a set time"
+   ],
+   "title": "Med School Study Tips That Actually Work",
+   "description": "The med school study tips that keep coming up from people a year ahead, backed by learning research: quiz yourself, space it out, start questions early, mix topics and keep a stop time. Free habit tracker!"
+  },
+  {
+   "template": "hook",
+   "kicker": "Study research",
+   "quote": "Rereading and highlighting feel productive. Quizzing yourself actually is.",
+   "headline": "Swap one passive habit this week",
+   "sub": "Free study habit tracker",
+   "title": "Rereading vs Active Recall: A Med School Study Tip",
+   "description": "A big 2013 review of learning techniques rated practice testing and spaced practice as the most useful, and rereading and highlighting as low utility. Here's how to swap one passive habit for an active one. Free tracker!"
+  },
+  {
+   "template": "split",
+   "headline": "Track the habits, not the hours",
+   "kicker": "Free printable · 2 pages",
+   "sub": "A two-week study habit tracker plus a one-page study tips plan.",
+   "page": 1,
+   "title": "Free Study Habit Tracker for Med Students (Printable)",
+   "description": "A free two-week study habit tracker for med students: reviews, active recall, questions, mixed topics, stop time, sleep and time outside medicine. Plus a one-page plan to swap passive habits for active ones!"
+  },
+  {
+   "template": "stack",
+   "headline": "Study smarter next block",
+   "kicker": "Med student study tips",
+   "page": 2,
+   "title": "How to Study Smarter in Med School (Free Planner)",
+   "description": "Pick one main resource per subject, plan your questions, set a stop time and ask an upperclassman what worked. A simple study tips plan for first-year med students, free to print!"
+  },
+  {
+   "template": "fan",
+   "headline": "Med school study habit tracker",
+   "kicker": "Free printable",
+   "sub": "Two-week tracker + study tips plan",
+   "pages": [
+    1,
+    2
+   ],
+   "title": "Med School Study Habit Tracker Printable",
+   "description": "Print a two-week study habit tracker and a study tips plan for med school. Check off reviews, questions, recall and sleep, then pick one habit to work on next. Free PDF, enjoy!"
+  }
+ ]
+}
