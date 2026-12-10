@@ -1909,5 +1909,29 @@
   "expires": null,
   "status": "queued",
   "publish_at": "2026-12-17T20:07:00Z"
+ },
+ {
+  "id": "how-much-does-it-cost-to-apply-to-med-school-10",
+  "post": "how-much-does-it-cost-to-apply-to-med-school",
+  "board": "medschool",
+  "image": "pins/how-much-does-it-cost-to-apply-to-med-school-10.jpg",
+  "title": "How Much Does AMCAS Cost? Fees by Number of Schools (2027)",
+  "description": "AMCAS for the 2027 cycle is $180 for the first school plus $48 for each one after it, per the AAMC. Here's what that adds up to at 10 to 30 schools, plus a free budget worksheet. Confirm current fees with the AAMC before you pay!",
+  "template": "list",
+  "expires": null,
+  "status": "queued",
+  "publish_at": "2026-12-12T18:52:00Z"
+ },
+ {
+  "id": "how-much-does-it-cost-to-apply-to-med-school-11",
+  "post": "how-much-does-it-cost-to-apply-to-med-school",
+  "board": "medschool",
+  "image": "pins/how-much-does-it-cost-to-apply-to-med-school-11.jpg",
+  "title": "Med School Application Budget Worksheet (Free Printable)",
+  "description": "MCAT, AMCAS, secondaries, extra tests and interviews, line by line. A free budget worksheet to plan your med school application costs for the 2027 cycle, plus how the AAMC Fee Assistance Program helps. You've got this!",
+  "template": "stack",
+  "expires": null,
+  "status": "queued",
+  "publish_at": "2026-12-18T18:52:00Z"
  }
 ]

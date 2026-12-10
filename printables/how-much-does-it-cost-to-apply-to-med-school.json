@@ -148,6 +148,28 @@
    "sub": "Real AMCAS fees + a free budget sheet",
    "title": "How to Spend Less Applying to Med School (Without Hurting Your Chances)",
    "description": "Every extra school adds an AMCAS fee plus a secondary fee. Build your list on fit, take the MCAT once on purpose, ask about secondary fee waivers and track every charge. Full cost breakdown with official AAMC fees and a free printable budget sheet!"
+  },
+  {
+   "template": "list",
+   "headline": "AMCAS fees by list size",
+   "kicker": "2027 AMCAS fees",
+   "items": [
+    "10 schools: $612",
+    "15 schools: $852",
+    "20 schools: $1,092",
+    "25 schools: $1,332",
+    "30 schools: $1,572"
+   ],
+   "title": "How Much Does AMCAS Cost? Fees by Number of Schools (2027)",
+   "description": "AMCAS for the 2027 cycle is $180 for the first school plus $48 for each one after it, per the AAMC. Here's what that adds up to at 10 to 30 schools, plus a free budget worksheet. Confirm current fees with the AAMC before you pay!"
+  },
+  {
+   "template": "stack",
+   "headline": "Budget the whole cycle before you start",
+   "kicker": "Applying to med school",
+   "page": 1,
+   "title": "Med School Application Budget Worksheet (Free Printable)",
+   "description": "MCAT, AMCAS, secondaries, extra tests and interviews, line by line. A free budget worksheet to plan your med school application costs for the 2027 cycle, plus how the AAMC Fee Assistance Program helps. You've got this!"
   }
  ]
 }
