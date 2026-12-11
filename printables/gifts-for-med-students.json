@@ -1,0 +1,207 @@
+{
+ "slug": "gifts-for-med-students",
+ "title": "Med Student Gift Planner",
+ "subtitle": "gifts they'll actually use",
+ "theme": "med",
+ "type": "list",
+ "board": "medlife",
+ "checkbox": true,
+ "site_label": "med mapped",
+ "pages": [
+  {
+   "title": "Gift ideas they'll actually use",
+   "note": "Check the ideas that fit your person, then plan it on page 2. The best gifts give a med student time, comfort, food or rest.",
+   "sections": [
+    {
+     "h": "Give them time back",
+     "items": [
+      "A home-cooked meal (or a few frozen ones)",
+      "Grocery delivery or a grocery run",
+      "An afternoon of laundry, errands or cleaning",
+      "Rides to the airport over break",
+      "A coupon for one chore of their choice",
+      ""
+     ]
+    },
+    {
+     "h": "Comfort for long days",
+     "items": [
+      "A cozy fleece or zip-up",
+      "Really comfortable socks",
+      "A big insulated water bottle",
+      "A soft blanket for late-night studying",
+      "Good slippers",
+      ""
+     ]
+    },
+    {
+     "h": "Study setup",
+     "items": [
+      "Noise-canceling or comfy headphones",
+      "A desk lamp with warm light",
+      "A laptop stand or lap desk",
+      "Their favorite pens and sticky notes",
+      "A nice planner or notebook",
+      ""
+     ]
+    },
+    {
+     "h": "Rest and fun",
+     "items": [
+      "A day out with you, no medicine talk",
+      "A favorite coffee shop gift card",
+      "Tickets to a movie, show or game",
+      "A book that's NOT about medicine",
+      "Something tied to a hobby they miss",
+      ""
+     ]
+    },
+    {
+     "h": "If they're on rotations (clinical years)",
+     "items": [
+      "Compression socks",
+      "Easy grab-and-go snacks",
+      "A small portable phone charger",
+      "A comfy bag for the hospital",
+      ""
+     ]
+    },
+    {
+     "h": "Ask before buying",
+     "items": [
+      "Stethoscope: ask which one (and if school provides)",
+      "Exam tools: usually skip, many schools have them",
+      "Study resources: ask which ones they use",
+      ""
+     ]
+    }
+   ]
+  },
+  {
+   "title": "My gift plan",
+   "note": "One small, thoughtful gift beats a big generic one. A handwritten note counts for a lot!",
+   "sections": [
+    {
+     "h": "Who I'm shopping for",
+     "items": [
+      "Name:",
+      "Year (first year, second year, rotations):",
+      "When they're home over break:"
+     ]
+    },
+    {
+     "h": "What would help them most right now",
+     "items": [
+      "Time / food / comfort / rest / fun:",
+      "Something they mentioned wanting:",
+      "Something they said they're tired of:"
+     ]
+    },
+    {
+     "h": "My top 3 ideas",
+     "items": [
+      "",
+      "",
+      ""
+     ]
+    },
+    {
+     "h": "Budget",
+     "items": [
+      "My budget: $",
+      "Gift:",
+      "Cost: $",
+      "Card or note: $"
+     ]
+    },
+    {
+     "h": "Card or gift card ideas",
+     "items": [
+      "Coffee shop near their school:",
+      "Food delivery or takeout spot:",
+      ""
+     ]
+    },
+    {
+     "h": "Things to quietly find out",
+     "items": [
+      "Sizes (fleece, socks, slippers):",
+      "Favorite snacks and coffee order:",
+      "Which stethoscope or resources they use:"
+     ]
+    },
+    {
+     "h": "A note to tuck in",
+     "items": [
+      "What I'm proud of them for:",
+      "Something to look forward to together:",
+      ""
+     ]
+    },
+    {
+     "h": "Checklist",
+     "items": [
+      "Ordered or made by:",
+      "Wrapped",
+      "Card written",
+      "Given (and a hug!)"
+     ]
+    }
+   ]
+  }
+ ],
+ "pins": [
+  {
+   "template": "list",
+   "headline": "Gifts med students actually use",
+   "kicker": "Med student gift ideas",
+   "items": [
+    "A home-cooked meal",
+    "A cozy fleece",
+    "Noise-canceling headphones",
+    "A day out, no medicine talk",
+    "Help with chores"
+   ],
+   "title": "Gifts for Med Students They'll Actually Use",
+   "description": "Gift ideas for med students that actually help: time back, comfort for long days, a better study setup and real rest. Plus a free printable gift planner to pick the right one!"
+  },
+  {
+   "template": "hook",
+   "kicker": "Gift idea for a med student",
+   "quote": "The best gift for a med student is time.",
+   "headline": "Cook, run errands, or take them out",
+   "sub": "Free med student gift planner",
+   "title": "The Best Gift for a Med Student Isn't a Thing",
+   "description": "Med students are short on time, so the gifts they remember are a home-cooked meal, help with errands, or a day out with zero medicine talk. Ideas and a free gift planner printable!"
+  },
+  {
+   "template": "split",
+   "headline": "Plan the perfect med student gift",
+   "kicker": "Free printable · 2 pages",
+   "sub": "Gift ideas by type, plus a one-page gift plan with budget.",
+   "page": 1,
+   "title": "Free Med Student Gift Planner (Printable)",
+   "description": "A free two-page gift planner for med students: gift ideas for time, comfort, studying and fun, plus a gift plan with budget, sizes to find out and a note to tuck in. Happy gifting!"
+  },
+  {
+   "template": "stack",
+   "headline": "Ask before you buy a stethoscope",
+   "kicker": "Med student gift tip",
+   "page": 1,
+   "title": "Buying a Stethoscope for a Med Student? Ask First",
+   "description": "A stethoscope is a classic med student gift, but ask which one they want first, and whether their school already provides one. More gift ideas they'll actually use, plus a free planner!"
+  },
+  {
+   "template": "fan",
+   "headline": "Med student gift guide",
+   "kicker": "Free planner",
+   "sub": "Gift ideas + a one-page gift plan",
+   "pages": [
+    1,
+    2
+   ],
+   "title": "Med Student Gift Guide + Free Gift Planner",
+   "description": "Shopping for a med student this holiday season? Print this free gift guide and planner: ideas they'll really use, a budget, and space for a heartfelt note. Enjoy!"
+  }
+ ]
+}

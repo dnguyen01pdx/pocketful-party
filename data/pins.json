@@ -1933,5 +1933,65 @@
   "expires": null,
   "status": "queued",
   "publish_at": "2026-12-18T18:52:00Z"
+ },
+ {
+  "id": "gifts-for-med-students-1",
+  "post": "gifts-for-med-students",
+  "board": "medlife",
+  "image": "pins/gifts-for-med-students-1.jpg",
+  "title": "Gifts for Med Students They'll Actually Use",
+  "description": "Gift ideas for med students that actually help: time back, comfort for long days, a better study setup and real rest. Plus a free printable gift planner to pick the right one!",
+  "template": "list",
+  "expires": null,
+  "status": "queued",
+  "publish_at": "2026-12-11T20:07:00Z"
+ },
+ {
+  "id": "gifts-for-med-students-2",
+  "post": "gifts-for-med-students",
+  "board": "medlife",
+  "image": "pins/gifts-for-med-students-2.jpg",
+  "title": "The Best Gift for a Med Student Isn't a Thing",
+  "description": "Med students are short on time, so the gifts they remember are a home-cooked meal, help with errands, or a day out with zero medicine talk. Ideas and a free gift planner printable!",
+  "template": "hook",
+  "expires": null,
+  "status": "queued",
+  "publish_at": "2026-12-13T20:07:00Z"
+ },
+ {
+  "id": "gifts-for-med-students-3",
+  "post": "gifts-for-med-students",
+  "board": "medlife",
+  "image": "pins/gifts-for-med-students-3.jpg",
+  "title": "Free Med Student Gift Planner (Printable)",
+  "description": "A free two-page gift planner for med students: gift ideas for time, comfort, studying and fun, plus a gift plan with budget, sizes to find out and a note to tuck in. Happy gifting!",
+  "template": "split",
+  "expires": null,
+  "status": "queued",
+  "publish_at": "2026-12-15T20:07:00Z"
+ },
+ {
+  "id": "gifts-for-med-students-4",
+  "post": "gifts-for-med-students",
+  "board": "medlife",
+  "image": "pins/gifts-for-med-students-4.jpg",
+  "title": "Buying a Stethoscope for a Med Student? Ask First",
+  "description": "A stethoscope is a classic med student gift, but ask which one they want first, and whether their school already provides one. More gift ideas they'll actually use, plus a free planner!",
+  "template": "stack",
+  "expires": null,
+  "status": "queued",
+  "publish_at": "2026-12-17T20:07:00Z"
+ },
+ {
+  "id": "gifts-for-med-students-5",
+  "post": "gifts-for-med-students",
+  "board": "medlife",
+  "image": "pins/gifts-for-med-students-5.jpg",
+  "title": "Med Student Gift Guide + Free Gift Planner",
+  "description": "Shopping for a med student this holiday season? Print this free gift guide and planner: ideas they'll really use, a budget, and space for a heartfelt note. Enjoy!",
+  "template": "fan",
+  "expires": null,
+  "status": "queued",
+  "publish_at": "2026-12-19T20:07:00Z"
  }
 ]
