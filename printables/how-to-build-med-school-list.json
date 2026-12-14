@@ -1,0 +1,201 @@
+{
+ "slug": "how-to-build-med-school-list",
+ "title": "Med School List Builder",
+ "subtitle": "numbers, fit and balance",
+ "theme": "med-blue",
+ "type": "list",
+ "board": "medschool",
+ "checkbox": true,
+ "site_label": "med mapped",
+ "pages": [
+  {
+   "title": "Build my school list",
+   "note": "Use the AAMC's MSAR (free basic profiles; full data with a subscription, free with Fee Assistance) and each school's own admissions page. Confirm every number for your cycle.",
+   "sections": [
+    {
+     "h": "My numbers",
+     "items": [
+      "Overall GPA:",
+      "Science GPA:",
+      "MCAT (or target):",
+      "State of legal residence:"
+     ]
+    },
+    {
+     "h": "Start with my own state",
+     "items": [
+      "Public MD schools in my state:",
+      "",
+      "Private schools nearby I'd love:",
+      ""
+     ]
+    },
+    {
+     "h": "Check out-of-state friendliness",
+     "items": [
+      "Look at in-state vs out-of-state accepted numbers",
+      "Cut schools that take almost no out-of-state students",
+      "Note schools with residency rules or limits",
+      "Check anything that says 'in-state only'"
+     ]
+    },
+    {
+     "h": "Mission and fit",
+     "items": [
+      "Schools whose mission matches my story:",
+      "",
+      "Research, primary care, rural or urban focus I want:",
+      "Curriculum style I'd thrive in (pass/fail, PBL, 3-year):"
+     ]
+    },
+    {
+     "h": "Practical stuff",
+     "items": [
+      "Cost of attendance + aid",
+      "Location, family, support system",
+      "Required courses I've taken (or still need)",
+      "Key AMCAS dates and school deadlines"
+     ]
+    },
+    {
+     "h": "AMCAS budget (2027: $180 first school + $48 each after)",
+     "items": [
+      "Number of schools:",
+      "AMCAS total:",
+      "Secondary fees (look up each):",
+      "Fee Assistance applied? (before paying anything)"
+     ]
+    },
+    {
+     "h": "People to ask",
+     "items": [
+      "Prehealth advisor:",
+      "Someone a year ahead:",
+      "Current student at a school I'm curious about:",
+      "Question I'll ask them:"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "My school list",
+   "note": "Aim for a balanced list: a few reaches, mostly targets, and solid likely schools. Talk it over with an advisor or someone a year ahead.",
+   "sections": [
+    {
+     "h": "Reach (my numbers are below their usual range)",
+     "items": [
+      "",
+      "",
+      "",
+      "",
+      ""
+     ]
+    },
+    {
+     "h": "Target (my numbers fit their usual range)",
+     "items": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ]
+    },
+    {
+     "h": "Likely (my numbers are above their usual range, and I fit)",
+     "items": [
+      "",
+      "",
+      "",
+      "",
+      ""
+     ]
+    },
+    {
+     "h": "Maybe (still deciding)",
+     "items": [
+      "",
+      "",
+      "",
+      ""
+     ]
+    },
+    {
+     "h": "Schools I cut and why",
+     "items": [
+      "",
+      "",
+      "",
+      ""
+     ]
+    },
+    {
+     "h": "Final check",
+     "items": [
+      "Every school takes applicants from my state",
+      "I can say why I want each school",
+      "I can afford the AMCAS + secondary total",
+      "Advisor or mentor looked it over"
+     ]
+    }
+   ]
+  }
+ ],
+ "pins": [
+  {
+   "template": "list",
+   "headline": "How to build your med school list",
+   "kicker": "Applying to med school",
+   "items": [
+    "Know your numbers",
+    "Start with your own state",
+    "Check out-of-state friendliness",
+    "Match the mission",
+    "Balance reach, target, likely"
+   ],
+   "title": "How to Build Your Med School List (Step by Step)",
+   "description": "A step-by-step way to build your med school list: know your numbers, start with your state's schools, check out-of-state friendliness in the AAMC's MSAR, match the mission and balance your list. Free worksheet!"
+  },
+  {
+   "template": "hook",
+   "kicker": "Med school list tip",
+   "quote": "A public school that takes almost no out-of-state students isn't a reach. It's a fee.",
+   "headline": "Check in-state vs out-of-state data first",
+   "sub": "Free med school list builder",
+   "title": "Out-of-State Friendly Med Schools: Check This First",
+   "description": "Before adding an out-of-state public med school, look at how many out-of-state applicants it actually accepts (the AAMC's MSAR shows it). It can save you a lot of application fees. Free list builder worksheet!"
+  },
+  {
+   "template": "split",
+   "headline": "Your school list, on one page",
+   "kicker": "Free printable · 2 pages",
+   "sub": "Numbers, fit and budget, then reach, target and likely schools.",
+   "page": 2,
+   "title": "Free Med School List Worksheet (Printable)",
+   "description": "A free two-page med school list builder: your numbers, in-state schools, out-of-state friendliness, mission fit and AMCAS budget, plus a reach, target and likely list with a final check. Applying next cycle? Start here!"
+  },
+  {
+   "template": "stack",
+   "headline": "Start your list with your own state",
+   "kicker": "Applying next cycle?",
+   "page": 1,
+   "title": "Where to Apply to Med School: Start With Your State",
+   "description": "Many public med schools mostly admit residents of their own state, so your state's schools are the best place to start your med school list. Then check fit, mission and cost. Free worksheet to plan it!"
+  },
+  {
+   "template": "fan",
+   "headline": "Med school list builder",
+   "kicker": "Free printable",
+   "sub": "Build it + balance it",
+   "pages": [
+    1,
+    2
+   ],
+   "title": "Med School List Builder Printable",
+   "description": "Plan where to apply to med school with a free printable: your numbers, in-state and out-of-state options, mission fit and budget, then a balanced reach, target and likely list. You've got this!"
+  }
+ ]
+}

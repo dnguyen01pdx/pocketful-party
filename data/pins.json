@@ -1993,5 +1993,65 @@
   "expires": null,
   "status": "queued",
   "publish_at": "2026-12-19T20:07:00Z"
+ },
+ {
+  "id": "how-to-build-med-school-list-1",
+  "post": "how-to-build-med-school-list",
+  "board": "medschool",
+  "image": "pins/how-to-build-med-school-list-1.jpg",
+  "title": "How to Build Your Med School List (Step by Step)",
+  "description": "A step-by-step way to build your med school list: know your numbers, start with your state's schools, check out-of-state friendliness in the AAMC's MSAR, match the mission and balance your list. Free worksheet!",
+  "template": "list",
+  "expires": null,
+  "status": "queued",
+  "publish_at": "2026-12-14T20:07:00Z"
+ },
+ {
+  "id": "how-to-build-med-school-list-2",
+  "post": "how-to-build-med-school-list",
+  "board": "medschool",
+  "image": "pins/how-to-build-med-school-list-2.jpg",
+  "title": "Out-of-State Friendly Med Schools: Check This First",
+  "description": "Before adding an out-of-state public med school, look at how many out-of-state applicants it actually accepts (the AAMC's MSAR shows it). It can save you a lot of application fees. Free list builder worksheet!",
+  "template": "hook",
+  "expires": null,
+  "status": "queued",
+  "publish_at": "2026-12-16T20:07:00Z"
+ },
+ {
+  "id": "how-to-build-med-school-list-3",
+  "post": "how-to-build-med-school-list",
+  "board": "medschool",
+  "image": "pins/how-to-build-med-school-list-3.jpg",
+  "title": "Free Med School List Worksheet (Printable)",
+  "description": "A free two-page med school list builder: your numbers, in-state schools, out-of-state friendliness, mission fit and AMCAS budget, plus a reach, target and likely list with a final check. Applying next cycle? Start here!",
+  "template": "split",
+  "expires": null,
+  "status": "queued",
+  "publish_at": "2026-12-18T20:07:00Z"
+ },
+ {
+  "id": "how-to-build-med-school-list-4",
+  "post": "how-to-build-med-school-list",
+  "board": "medschool",
+  "image": "pins/how-to-build-med-school-list-4.jpg",
+  "title": "Where to Apply to Med School: Start With Your State",
+  "description": "Many public med schools mostly admit residents of their own state, so your state's schools are the best place to start your med school list. Then check fit, mission and cost. Free worksheet to plan it!",
+  "template": "stack",
+  "expires": null,
+  "status": "queued",
+  "publish_at": "2026-12-20T20:07:00Z"
+ },
+ {
+  "id": "how-to-build-med-school-list-5",
+  "post": "how-to-build-med-school-list",
+  "board": "medschool",
+  "image": "pins/how-to-build-med-school-list-5.jpg",
+  "title": "Med School List Builder Printable",
+  "description": "Plan where to apply to med school with a free printable: your numbers, in-state and out-of-state options, mission fit and budget, then a balanced reach, target and likely list. You've got this!",
+  "template": "fan",
+  "expires": null,
+  "status": "queued",
+  "publish_at": "2026-12-22T20:07:00Z"
  }
 ]
