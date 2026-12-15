@@ -2053,5 +2053,29 @@
   "expires": null,
   "status": "queued",
   "publish_at": "2026-12-22T20:07:00Z"
+ },
+ {
+  "id": "med-school-application-timeline-10",
+  "post": "med-school-application-timeline",
+  "board": "medschool",
+  "image": "pins/med-school-application-timeline-10.jpg",
+  "title": "2027 AMCAS Dates Every Med School Applicant Should Know",
+  "description": "The 2027 AMCAS dates from the AAMC: the application opens May 5, you can submit May 28, schools start receiving applications June 26, and Early Decision is due Aug 3. Plus a free month-by-month timeline printable!",
+  "template": "list",
+  "expires": null,
+  "status": "queued",
+  "publish_at": "2026-12-20T19:37:00Z"
+ },
+ {
+  "id": "med-school-application-timeline-11",
+  "post": "med-school-application-timeline",
+  "board": "medschool",
+  "image": "pins/med-school-application-timeline-11.jpg",
+  "title": "When to Start Your Med School Personal Statement",
+  "description": "January to April is the sweet spot to draft your personal statement (5,300 characters on AMCAS), your activity descriptions and your first school list. A free month-by-month med school application timeline to plan it all!",
+  "template": "stack",
+  "expires": null,
+  "status": "queued",
+  "publish_at": "2026-12-24T19:37:00Z"
  }
 ]
