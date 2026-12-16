@@ -635,7 +635,34 @@
   "category": "applying",
   "keyword": "pre med",
   "publish_by": "2026-12-16",
-  "status": "",
+  "status": "published",
   "note": "'pre med' avg 40 steady; hours, letters, MCAT plan, shadowing asks; official facts only"
+ },
+ {
+  "slug": "what-to-expect-first-year-med-school",
+  "title": "What to Expect Your First Year of Med School (Free Checklist)",
+  "category": "med-school",
+  "keyword": "med school",
+  "publish_by": "2026-12-18",
+  "status": "",
+  "note": "for newly accepted applicants; only Dylan's confirmed facts; no school-specific claims"
+ },
+ {
+  "slug": "med-school-acceptance-next-steps",
+  "title": "Accepted to Med School? What to Do Next (Free Checklist)",
+  "category": "applying",
+  "keyword": "med school",
+  "publish_by": "2026-12-21",
+  "status": "",
+  "note": "AAMC Application and Acceptance Protocols + Choose Your Medical School tool dates for the current cycle, from aamc.org only"
+ },
+ {
+  "slug": "how-to-take-notes-in-med-school",
+  "title": "How to Take Notes in Med School (Free Note Template)",
+  "category": "med-school",
+  "keyword": "study tips",
+  "publish_by": "2026-12-23",
+  "status": "",
+  "note": "'study tips' avg 65; active recall framing, no overlap with study-tips post"
  }
 ]

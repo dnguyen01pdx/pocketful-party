@@ -2077,5 +2077,65 @@
   "expires": null,
   "status": "queued",
   "publish_at": "2026-12-24T19:37:00Z"
+ },
+ {
+  "id": "premed-winter-break-checklist-1",
+  "post": "premed-winter-break-checklist",
+  "board": "medschool",
+  "image": "pins/premed-winter-break-checklist-1.jpg",
+  "title": "Premed Winter Break Checklist (Free Printable)",
+  "description": "A gentle premed winter break checklist: rest first, then update your activity log, pick up a few hours at home, sketch your MCAT plan and look up summer program deadlines. Free printable!",
+  "template": "list",
+  "expires": null,
+  "status": "queued",
+  "publish_at": "2026-12-16T20:07:00Z"
+ },
+ {
+  "id": "premed-winter-break-checklist-2",
+  "post": "premed-winter-break-checklist",
+  "board": "medschool",
+  "image": "pins/premed-winter-break-checklist-2.jpg",
+  "title": "How Premeds Should Actually Spend Winter Break",
+  "description": "You don't need to cram every premed task into winter break. Rest first, then pick 3 to 5 small wins like updating your activity log or planning your MCAT window. Free checklist to plan it!",
+  "template": "hook",
+  "expires": null,
+  "status": "queued",
+  "publish_at": "2026-12-18T20:07:00Z"
+ },
+ {
+  "id": "premed-winter-break-checklist-3",
+  "post": "premed-winter-break-checklist",
+  "board": "medschool",
+  "image": "pins/premed-winter-break-checklist-3.jpg",
+  "title": "Free Premed Winter Break Planner (Printable)",
+  "description": "A free two-page premed planner for winter break: rest, activity log, clinical hours, shadowing, letters and an MCAT plan, plus a spring and summer plan with deadlines. Enjoy your break!",
+  "template": "split",
+  "expires": null,
+  "status": "queued",
+  "publish_at": "2026-12-20T20:07:00Z"
+ },
+ {
+  "id": "premed-winter-break-checklist-4",
+  "post": "premed-winter-break-checklist",
+  "board": "medschool",
+  "image": "pins/premed-winter-break-checklist-4.jpg",
+  "title": "Premeds: Look Up Summer Program Deadlines Over Break",
+  "description": "Many summer research and clinical programs close in January or February, so winter break is a great time to look them up. A free premed planner for spring and summer, plus a winter break checklist!",
+  "template": "stack",
+  "expires": null,
+  "status": "queued",
+  "publish_at": "2026-12-22T20:07:00Z"
+ },
+ {
+  "id": "premed-winter-break-checklist-5",
+  "post": "premed-winter-break-checklist",
+  "board": "medschool",
+  "image": "pins/premed-winter-break-checklist-5.jpg",
+  "title": "Premed Winter Break Planner Printable",
+  "description": "Print a free premed winter break checklist and a spring and summer plan: rest, hours, letters, MCAT and summer deadlines, one small step at a time. You've got this!",
+  "template": "fan",
+  "expires": null,
+  "status": "queued",
+  "publish_at": "2026-12-24T20:07:00Z"
  }
 ]

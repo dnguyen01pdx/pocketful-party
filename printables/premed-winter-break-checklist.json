@@ -1,0 +1,184 @@
+{
+ "slug": "premed-winter-break-checklist",
+ "title": "Premed Winter Break Checklist",
+ "subtitle": "rest + small wins",
+ "theme": "med",
+ "type": "list",
+ "board": "medschool",
+ "checkbox": true,
+ "site_label": "med mapped",
+ "pages": [
+  {
+   "title": "Rest first, then a few small wins",
+   "note": "Pick 3 to 5 things, not all of them! Break is for rest too. Confirm any fees, dates or rules on the official AAMC and school pages for your cycle.",
+   "sections": [
+    {
+     "h": "Rest (do this first, really)",
+     "items": [
+      "A few days with zero premed anything",
+      "Sleep in at least twice",
+      "Time with family and friends",
+      "One fun thing I've been putting off"
+     ]
+    },
+    {
+     "h": "Update my activity log",
+     "items": [
+      "Add this semester's hours to each activity",
+      "Update contacts (name, title, email)",
+      "Jot down 1-2 moments from each activity",
+      "Note anything new I started"
+     ]
+    },
+    {
+     "h": "Clinical, volunteering + shadowing",
+     "items": [
+      "Pick up a few shifts or volunteer days at home",
+      "Ask a hometown doctor about shadowing",
+      "Email a thank-you to anyone I shadowed",
+      "Log new hours the same day"
+     ]
+    },
+    {
+     "h": "Letters of recommendation",
+     "items": [
+      "List who might write for me",
+      "Send a quick holiday update to a past professor",
+      "Note which classes still give me a letter chance",
+      ""
+     ]
+    },
+    {
+     "h": "MCAT plan",
+     "items": [
+      "Pick a target test window",
+      "Check registration dates for that window",
+      "Take a diagnostic, or just skim the content outline",
+      "Sketch a study schedule (no starting yet required!)"
+     ]
+    },
+    {
+     "h": "Something just for me",
+     "items": [
+      "A hobby I miss:",
+      "A book that's NOT for class:",
+      "Someone I want to catch up with:",
+      ""
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Plan the spring + summer",
+   "note": "Lots of summer programs have deadlines around the end of winter break or early spring, so check each one now.",
+   "sections": [
+    {
+     "h": "Summer opportunities to look up",
+     "items": [
+      "Research or summer programs + their deadlines:",
+      "",
+      "Clinical job or volunteering I could do:",
+      ""
+     ]
+    },
+    {
+     "h": "Spring semester classes",
+     "items": [
+      "Prereqs still needed:",
+      "Which semester for each:",
+      "Advisor meeting date:"
+     ]
+    },
+    {
+     "h": "Applying next cycle?",
+     "items": [
+      "Start a rough school list",
+      "Check if Fee Assistance (FAP) might apply to me, before paying for anything",
+      "Write a few personal statement memories (no essay yet!)",
+      "Read the AMCAS overview so nothing surprises me"
+     ]
+    },
+    {
+     "h": "Questions for my advisor",
+     "items": [
+      "",
+      "",
+      ""
+     ]
+    },
+    {
+     "h": "My 3-5 picks for this break",
+     "items": [
+      "",
+      "",
+      "",
+      "",
+      ""
+     ]
+    },
+    {
+     "h": "Back-to-school check",
+     "items": [
+      "Hours logged and up to date",
+      "One thing I'm proud of from fall:",
+      "One small goal for spring:"
+     ]
+    }
+   ]
+  }
+ ],
+ "pins": [
+  {
+   "template": "list",
+   "headline": "Premed winter break checklist",
+   "kicker": "Pre med winter break",
+   "items": [
+    "Rest first (really!)",
+    "Update your activity log",
+    "Pick up hours at home",
+    "Sketch an MCAT plan",
+    "Look up summer deadlines"
+   ],
+   "title": "Premed Winter Break Checklist (Free Printable)",
+   "description": "A gentle premed winter break checklist: rest first, then update your activity log, pick up a few hours at home, sketch your MCAT plan and look up summer program deadlines. Free printable!"
+  },
+  {
+   "template": "hook",
+   "kicker": "Pre med tip",
+   "quote": "Winter break isn't for doing everything. Pick 3 to 5 small wins.",
+   "headline": "And rest first, for real",
+   "sub": "Free premed winter break checklist",
+   "title": "How Premeds Should Actually Spend Winter Break",
+   "description": "You don't need to cram every premed task into winter break. Rest first, then pick 3 to 5 small wins like updating your activity log or planning your MCAT window. Free checklist to plan it!"
+  },
+  {
+   "template": "split",
+   "headline": "Your premed winter break, planned",
+   "kicker": "Free printable · 2 pages",
+   "sub": "Rest, hours, letters and MCAT, plus a spring and summer plan.",
+   "page": 1,
+   "title": "Free Premed Winter Break Planner (Printable)",
+   "description": "A free two-page premed planner for winter break: rest, activity log, clinical hours, shadowing, letters and an MCAT plan, plus a spring and summer plan with deadlines. Enjoy your break!"
+  },
+  {
+   "template": "stack",
+   "headline": "Summer deadlines come early",
+   "kicker": "Pre med planning",
+   "page": 2,
+   "title": "Premeds: Look Up Summer Program Deadlines Over Break",
+   "description": "Lots of summer research and clinical programs have deadlines around the end of winter break, so it's a great time to look them up. A free premed planner for spring and summer, plus a winter break checklist!"
+  },
+  {
+   "template": "fan",
+   "headline": "Premed winter break planner",
+   "kicker": "Free printable",
+   "sub": "Checklist + spring and summer plan",
+   "pages": [
+    1,
+    2
+   ],
+   "title": "Premed Winter Break Planner Printable",
+   "description": "Print a free premed winter break checklist and a spring and summer plan: rest, hours, letters, MCAT and summer deadlines, one small step at a time. You've got this!"
+  }
+ ]
+}
