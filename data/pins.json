@@ -2137,5 +2137,29 @@
   "expires": null,
   "status": "queued",
   "publish_at": "2026-12-24T20:07:00Z"
+ },
+ {
+  "id": "secondary-essay-prompts-prewriting-8",
+  "post": "secondary-essay-prompts-prewriting",
+  "board": "medschool",
+  "image": "pins/secondary-essay-prompts-prewriting-8.jpg",
+  "title": "Secondary Essay Tip: Draft a 100-Word and 300-Word Version",
+  "description": "Word limits for the diversity prompt (and others) vary a lot from school to school, so pre-write a short and a long version now. Cutting a long draft later takes longer than you think! Free secondary pre-writing planner.",
+  "template": "split",
+  "expires": null,
+  "status": "queued",
+  "publish_at": "2026-12-21T14:52:00Z"
+ },
+ {
+  "id": "secondary-essay-prompts-prewriting-9",
+  "post": "secondary-essay-prompts-prewriting",
+  "board": "medschool",
+  "image": "pins/secondary-essay-prompts-prewriting-9.jpg",
+  "title": "Will Every Med School Send You a Secondary? Plan for It",
+  "description": "Most med schools send a secondary to nearly every applicant, and most charge a fee, so plan for one from each school on your list. A free pre-writing plan for the five most common secondary prompts!",
+  "template": "hook",
+  "expires": null,
+  "status": "queued",
+  "publish_at": "2026-12-26T14:52:00Z"
  }
 ]
