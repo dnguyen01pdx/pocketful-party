@@ -1,0 +1,220 @@
+{
+ "slug": "what-to-expect-first-year-med-school",
+ "title": "First Year of Med School Checklist",
+ "subtitle": "before you start + your first months",
+ "theme": "study",
+ "type": "list",
+ "board": "medschool",
+ "checkbox": true,
+ "site_label": "med mapped",
+ "pages": [
+  {
+   "title": "Before day one",
+   "note": "Every school does this a little differently, so your school's own emails and portal win over any list (including this one!).",
+   "sections": [
+    {
+     "h": "Paperwork + deadlines",
+     "items": [
+      "Immunization and health forms (due date:)",
+      "Background check / drug screen if required",
+      "Health insurance: school plan or waiver",
+      "Financial aid steps done (loans, entrance counseling)",
+      "Orientation date + dress code:"
+     ]
+    },
+    {
+     "h": "Housing + life setup",
+     "items": [
+      "Housing signed (commute time:)",
+      "Grocery store, pharmacy + gym nearby",
+      "Find a doctor and a dentist near school",
+      "Rough monthly budget written down"
+     ]
+    },
+    {
+     "h": "Your school's tools",
+     "items": [
+      "School email + learning portal working",
+      "Find the class schedule / curriculum calendar",
+      "Note the first exam date:",
+      "Ask a second-year what they'd actually buy"
+     ]
+    },
+    {
+     "h": "Rest before it starts (really!)",
+     "items": [
+      "One trip, visit or fun thing just for me:",
+      "Catch up with friends and family",
+      "Sleep schedule I want to keep:",
+      ""
+     ]
+    },
+    {
+     "h": "Things I'm nervous about",
+     "items": [
+      "",
+      "",
+      "Who I can talk to about them:"
+     ]
+    },
+    {
+     "h": "Money basics",
+     "items": [
+      "Loan disbursement date:",
+      "Monthly rent + bills:",
+      "Emergency cushion goal:",
+      "Ask financial aid: who do I contact with questions?"
+     ]
+    },
+    {
+     "h": "First week plan",
+     "items": [
+      "Know where orientation is + when to arrive",
+      "Bring what the school asks for:",
+      "Pack easy meals for the first few days",
+      "Plan one fun thing for the first weekend"
+     ]
+    },
+    {
+     "h": "Questions to ask a current student",
+     "items": [
+      "What do you wish you'd known before starting?",
+      "What resources do most people use here?",
+      ""
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Your first months",
+   "note": "You don't need a perfect system in week one. Try things for a few weeks, keep what works and drop the rest.",
+   "sections": [
+    {
+     "h": "Find my study system",
+     "items": [
+      "Lectures: live, recorded or a mix?",
+      "Main resource besides lecture:",
+      "Anki or another review method:",
+      "Check-in after the first exam: what worked?"
+     ]
+    },
+    {
+     "h": "Weekly rhythm",
+     "items": [
+      "A set time each day to stop studying",
+      "One full or half day off each week",
+      "Exercise days:",
+      "Meal prep / grocery day:"
+     ]
+    },
+    {
+     "h": "People",
+     "items": [
+      "Classmates I study or eat with:",
+      "A second- or third-year to ask questions",
+      "Faculty advisor / learning specialist:",
+      "Call home day:"
+     ]
+    },
+    {
+     "h": "Beyond class (no rush!)",
+     "items": [
+      "1-2 student groups that sound fun",
+      "Interest in research? Ask once settled",
+      "Specialties I'm curious about:",
+      ""
+     ]
+    },
+    {
+     "h": "Signs I need to ask for help",
+     "items": [
+      "Falling behind 2+ weeks",
+      "Not sleeping or eating well for a while",
+      "Wellness / counseling contact:",
+      "Academic support contact:"
+     ]
+    },
+    {
+     "h": "After my first exam",
+     "items": [
+      "What helped the most:",
+      "What felt busy but didn't stick:",
+      "One thing to change for the next block:",
+      "One thing I'm proud of:"
+     ]
+    },
+    {
+     "h": "Things that can wait (for now!)",
+     "items": [
+      "Picking a specialty",
+      "Big research or leadership roles",
+      "Studying for Step 1",
+      "Comparing myself to classmates"
+     ]
+    },
+    {
+     "h": "Small wins this month",
+     "items": [
+      "",
+      "",
+      ""
+     ]
+    }
+   ]
+  }
+ ],
+ "pins": [
+  {
+   "template": "list",
+   "headline": "What to expect your first year of med school",
+   "kicker": "Starting med school",
+   "items": [
+    "Lots of new info, fast",
+    "Pass/fail at many schools",
+    "Anatomy + early clinical skills",
+    "Classmates become your people",
+    "Time off still matters"
+   ],
+   "title": "What to Expect Your First Year of Med School (Free Checklist)",
+   "description": "Starting med school soon? Here's an honest look at first year: the pace, the classes, early clinical skills, finding your study system and keeping a life. Plus a free checklist for before day one and your first months!"
+  },
+  {
+   "template": "hook",
+   "kicker": "Incoming med students",
+   "quote": "You don't need a perfect study system in week one.",
+   "headline": "Try things, keep what works",
+   "sub": "Free first-year med school checklist",
+   "title": "Starting Med School? Don't Stress About the Perfect System",
+   "description": "First year of med school is a lot of trial and error, and that's okay! Try a few study methods for a few weeks, check in after your first exam and keep what works. Free checklist for your first months!"
+  },
+  {
+   "template": "split",
+   "headline": "Before day one of med school",
+   "kicker": "Free printable · 2 pages",
+   "sub": "Paperwork, housing, school tools and rest, plus your first months.",
+   "page": 1,
+   "title": "Before Med School Starts: Free Checklist for Incoming Students",
+   "description": "A free checklist for newly accepted med students: health forms, insurance, financial aid, housing, your school's tools and real rest before day one. Plus a page for your first months!"
+  },
+  {
+   "template": "stack",
+   "headline": "Your first months of med school",
+   "kicker": "M1 planner",
+   "page": 2,
+   "title": "First Months of Med School Planner (Free Printable)",
+   "description": "Plan your first months of med school: find your study system, set a weekly rhythm with real time off, find your people and know when to ask for help. Free printable planner!"
+  },
+  {
+   "template": "fan",
+   "headline": "First year of med school checklist",
+   "kicker": "Free printable",
+   "sub": "Before day one + your first months",
+   "pages": [
+    1,
+    2
+   ],
+   "title": "First Year of Med School Checklist Printable",
+   "description": "Print a free two-page checklist for starting med school: everything to sort before day one, plus a plan for your study system, weekly rhythm and support in your first months. You've got this!"
+  }
+ ]
+}

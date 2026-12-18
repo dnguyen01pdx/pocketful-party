@@ -2161,5 +2161,65 @@
   "expires": null,
   "status": "queued",
   "publish_at": "2026-12-26T14:52:00Z"
+ },
+ {
+  "id": "what-to-expect-first-year-med-school-1",
+  "post": "what-to-expect-first-year-med-school",
+  "board": "medschool",
+  "image": "pins/what-to-expect-first-year-med-school-1.jpg",
+  "title": "What to Expect Your First Year of Med School (Free Checklist)",
+  "description": "Starting med school soon? Here's an honest look at first year: the pace, the classes, early clinical skills, finding your study system and keeping a life. Plus a free checklist for before day one and your first months!",
+  "template": "list",
+  "expires": null,
+  "status": "queued",
+  "publish_at": "2026-12-18T20:07:00Z"
+ },
+ {
+  "id": "what-to-expect-first-year-med-school-2",
+  "post": "what-to-expect-first-year-med-school",
+  "board": "medschool",
+  "image": "pins/what-to-expect-first-year-med-school-2.jpg",
+  "title": "Starting Med School? Don't Stress About the Perfect System",
+  "description": "First year of med school is a lot of trial and error, and that's okay! Try a few study methods for a few weeks, check in after your first exam and keep what works. Free checklist for your first months!",
+  "template": "hook",
+  "expires": null,
+  "status": "queued",
+  "publish_at": "2026-12-20T20:07:00Z"
+ },
+ {
+  "id": "what-to-expect-first-year-med-school-3",
+  "post": "what-to-expect-first-year-med-school",
+  "board": "medschool",
+  "image": "pins/what-to-expect-first-year-med-school-3.jpg",
+  "title": "Before Med School Starts: Free Checklist for Incoming Students",
+  "description": "A free checklist for newly accepted med students: health forms, insurance, financial aid, housing, your school's tools and real rest before day one. Plus a page for your first months!",
+  "template": "split",
+  "expires": null,
+  "status": "queued",
+  "publish_at": "2026-12-22T20:07:00Z"
+ },
+ {
+  "id": "what-to-expect-first-year-med-school-4",
+  "post": "what-to-expect-first-year-med-school",
+  "board": "medschool",
+  "image": "pins/what-to-expect-first-year-med-school-4.jpg",
+  "title": "First Months of Med School Planner (Free Printable)",
+  "description": "Plan your first months of med school: find your study system, set a weekly rhythm with real time off, find your people and know when to ask for help. Free printable planner!",
+  "template": "stack",
+  "expires": null,
+  "status": "queued",
+  "publish_at": "2026-12-24T20:07:00Z"
+ },
+ {
+  "id": "what-to-expect-first-year-med-school-5",
+  "post": "what-to-expect-first-year-med-school",
+  "board": "medschool",
+  "image": "pins/what-to-expect-first-year-med-school-5.jpg",
+  "title": "First Year of Med School Checklist Printable",
+  "description": "Print a free two-page checklist for starting med school: everything to sort before day one, plus a plan for your study system, weekly rhythm and support in your first months. You've got this!",
+  "template": "fan",
+  "expires": null,
+  "status": "queued",
+  "publish_at": "2026-12-26T20:07:00Z"
  }
 ]
