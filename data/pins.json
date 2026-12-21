@@ -2189,7 +2189,7 @@
  {
   "id": "what-to-expect-first-year-med-school-3",
   "post": "what-to-expect-first-year-med-school",
-  "board": "medschool",
+  "board": "medlife",
   "image": "pins/what-to-expect-first-year-med-school-3.jpg",
   "title": "Before Med School Starts: Free Checklist for Incoming Students",
   "description": "A free checklist for newly accepted med students: health forms, insurance, financial aid, housing, your school's tools and real rest before day one. Plus a page for your first months!",
@@ -2201,7 +2201,7 @@
  {
   "id": "what-to-expect-first-year-med-school-4",
   "post": "what-to-expect-first-year-med-school",
-  "board": "medschool",
+  "board": "medlife",
   "image": "pins/what-to-expect-first-year-med-school-4.jpg",
   "title": "First Months of Med School Planner (Free Printable)",
   "description": "Plan your first months of med school: find your study system, set a weekly rhythm with real time off, find your people and know when to ask for help. Free printable planner!",
@@ -2213,7 +2213,7 @@
  {
   "id": "what-to-expect-first-year-med-school-5",
   "post": "what-to-expect-first-year-med-school",
-  "board": "medschool",
+  "board": "medlife",
   "image": "pins/what-to-expect-first-year-med-school-5.jpg",
   "title": "First Year of Med School Checklist Printable",
   "description": "Print a free two-page checklist for starting med school: everything to sort before day one, plus a plan for your study system, weekly rhythm and support in your first months. You've got this!",
@@ -2221,5 +2221,65 @@
   "expires": null,
   "status": "queued",
   "publish_at": "2026-12-26T20:07:00Z"
+ },
+ {
+  "id": "med-school-acceptance-next-steps-1",
+  "post": "med-school-acceptance-next-steps",
+  "board": "medschool",
+  "image": "pins/med-school-acceptance-next-steps-1.jpg",
+  "title": "Accepted to Med School? What to Do Next (Free Checklist)",
+  "description": "Got a med school acceptance? Congrats! Here's what to do next: read your offer, learn the AAMC spring dates for 2027 entry, compare offers, sort financial aid and rest before you start. Free checklist!",
+  "template": "list",
+  "expires": null,
+  "status": "queued",
+  "publish_at": "2026-12-21T20:07:00Z"
+ },
+ {
+  "id": "med-school-acceptance-next-steps-2",
+  "post": "med-school-acceptance-next-steps",
+  "board": "medschool",
+  "image": "pins/med-school-acceptance-next-steps-2.jpg",
+  "title": "Med School Acceptances: The AAMC April Dates to Know",
+  "description": "Holding more than one med school acceptance? The AAMC asks applicants entering in 2027 to narrow to three by April 15 and hold just one starting April 30. Free checklist with every step!",
+  "template": "hook",
+  "expires": null,
+  "status": "queued",
+  "publish_at": "2026-12-23T20:07:00Z"
+ },
+ {
+  "id": "med-school-acceptance-next-steps-3",
+  "post": "med-school-acceptance-next-steps",
+  "board": "medschool",
+  "image": "pins/med-school-acceptance-next-steps-3.jpg",
+  "title": "Free Med School Acceptance Checklist (Printable)",
+  "description": "A free two-page checklist for accepted med school applicants: read your offer, the AAMC spring dates, keeping your cycle tidy, comparing offers, financial aid and getting ready to start!",
+  "template": "split",
+  "expires": null,
+  "status": "queued",
+  "publish_at": "2026-12-25T20:07:00Z"
+ },
+ {
+  "id": "med-school-acceptance-next-steps-4",
+  "post": "med-school-acceptance-next-steps",
+  "board": "medschool",
+  "image": "pins/med-school-acceptance-next-steps-4.jpg",
+  "title": "How to Compare Med School Acceptance Offers (Free Worksheet)",
+  "description": "Choosing between med school acceptances? Write cost of attendance, aid, revisit dates and gut feeling side by side, then plan financial aid and the months before you start. Free worksheet!",
+  "template": "stack",
+  "expires": null,
+  "status": "queued",
+  "publish_at": "2026-12-27T20:07:00Z"
+ },
+ {
+  "id": "med-school-acceptance-next-steps-5",
+  "post": "med-school-acceptance-next-steps",
+  "board": "medschool",
+  "image": "pins/med-school-acceptance-next-steps-5.jpg",
+  "title": "Med School Acceptance Next Steps Printable",
+  "description": "Print a free two-page checklist for after your med school acceptance: offer details, AAMC spring steps, comparing offers, financial aid and getting ready to start. You did it!",
+  "template": "fan",
+  "expires": null,
+  "status": "queued",
+  "publish_at": "2026-12-29T20:07:00Z"
  }
 ]

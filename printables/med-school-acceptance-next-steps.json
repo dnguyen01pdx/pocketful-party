@@ -1,0 +1,184 @@
+{
+ "slug": "med-school-acceptance-next-steps",
+ "title": "Accepted to Med School: Next Steps",
+ "subtitle": "offers, deadlines + getting ready",
+ "theme": "med-blue",
+ "type": "list",
+ "board": "medschool",
+ "checkbox": true,
+ "site_label": "med mapped",
+ "pages": [
+  {
+   "title": "Right after the good news",
+   "note": "Dates below are the AAMC's for applicants entering in 2027 (Choose Your Medical School tool). Schools can set their own deadlines too, so confirm every date on the AAMC site and in each school's emails.",
+   "sections": [
+    {
+     "h": "Celebrate first (really!)",
+     "items": [
+      "Tell the people who helped me",
+      "Thank my letter writers + advisor",
+      "Do one fun thing just to celebrate:"
+     ]
+    },
+    {
+     "h": "Read the offer carefully",
+     "items": [
+      "School + program:",
+      "Response deadline:",
+      "Deposit amount + whether it's refundable:",
+      "Conditions (final transcript, background check, etc.):",
+      "Who to contact with questions:"
+     ]
+    },
+    {
+     "h": "AAMC spring steps (2027 entry)",
+     "items": [
+      "Feb 19: Plan to Enroll opens in the CYMS tool",
+      "Apr 15: hold no more than 3 acceptances",
+      "Apr 30: hold only 1 acceptance; Commit to Enroll opens",
+      "Each school's own Commit to Enroll deadline:"
+     ]
+    },
+    {
+     "h": "Keep the rest of my cycle tidy",
+     "items": [
+      "Contact info up to date in AMCAS",
+      "Withdraw from schools I won't attend, promptly",
+      "Cancel interviews I won't use (so someone else gets the spot)",
+      "Keep my waitlist / alternate list choices current"
+     ]
+    },
+    {
+     "h": "My schools at a glance",
+     "items": [
+      "Accepted:",
+      "Alternate / waitlist:",
+      "Still waiting on:",
+      "Withdrawn (date):"
+     ]
+    },
+    {
+     "h": "Questions for the school",
+     "items": [
+      "",
+      "",
+      ""
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Compare offers + get ready",
+   "note": "If you're choosing between schools, write the real numbers down side by side. If it's one school, use this page to plan the months before you start!",
+   "sections": [
+    {
+     "h": "Compare my offers",
+     "items": [
+      "School A: cost of attendance / aid offered:",
+      "School B: cost of attendance / aid offered:",
+      "School C: cost of attendance / aid offered:",
+      "Second look / revisit dates:",
+      "Where I felt most at home:"
+     ]
+    },
+    {
+     "h": "Money + financial aid",
+     "items": [
+      "FAFSA and school aid forms submitted",
+      "Any extra school-specific aid forms:",
+      "Questions for the financial aid office:",
+      "Rough budget for moving + the first month"
+     ]
+    },
+    {
+     "h": "Before I start",
+     "items": [
+      "Watch for school emails + portal tasks",
+      "Health / immunization forms due:",
+      "Housing search started",
+      "Orientation date:"
+     ]
+    },
+    {
+     "h": "Rest + enjoy the time",
+     "items": [
+      "No pre-studying required!",
+      "A trip, visit or hobby I want to do:",
+      "People I want to see before I move:"
+     ]
+    },
+    {
+     "h": "Second look questions to ask students",
+     "items": [
+      "What do you wish you'd known before choosing here?",
+      "How is support when classes get hard?",
+      "Where do most students live?",
+      ""
+     ]
+    },
+    {
+     "h": "Things I'm excited about",
+     "items": [
+      "",
+      "",
+      ""
+     ]
+    }
+   ]
+  }
+ ],
+ "pins": [
+  {
+   "template": "list",
+   "headline": "Accepted to med school? Do this next",
+   "kicker": "Med school acceptance",
+   "items": [
+    "Celebrate + thank your writers",
+    "Read every offer carefully",
+    "Know the AAMC spring dates",
+    "Withdraw promptly when you decide",
+    "Then rest before you start"
+   ],
+   "title": "Accepted to Med School? What to Do Next (Free Checklist)",
+   "description": "Got a med school acceptance? Congrats! Here's what to do next: read your offer, learn the AAMC spring dates for 2027 entry, compare offers, sort financial aid and rest before you start. Free checklist!"
+  },
+  {
+   "template": "hook",
+   "kicker": "Med school acceptance tip",
+   "quote": "By April 30, the AAMC says to hold only one acceptance.",
+   "headline": "Know your spring dates early",
+   "sub": "Free acceptance next-steps checklist",
+   "title": "Med School Acceptances: The AAMC April Dates to Know",
+   "description": "Holding more than one med school acceptance? The AAMC asks applicants entering in 2027 to narrow to three by April 15 and hold just one starting April 30. Free checklist with every step!"
+  },
+  {
+   "template": "split",
+   "headline": "What to do after your acceptance",
+   "kicker": "Free printable · 2 pages",
+   "sub": "Offer details, AAMC dates, withdrawing and tidy next steps.",
+   "page": 1,
+   "title": "Free Med School Acceptance Checklist (Printable)",
+   "description": "A free two-page checklist for accepted med school applicants: read your offer, the AAMC spring dates, keeping your cycle tidy, comparing offers, financial aid and getting ready to start!"
+  },
+  {
+   "template": "stack",
+   "headline": "Compare your med school offers",
+   "kicker": "Accepted applicants",
+   "page": 2,
+   "title": "How to Compare Med School Acceptance Offers (Free Worksheet)",
+   "description": "Choosing between med school acceptances? Write cost of attendance, aid, revisit dates and gut feeling side by side, then plan financial aid and the months before you start. Free worksheet!"
+  },
+  {
+   "template": "fan",
+   "headline": "Med school acceptance next steps",
+   "kicker": "Free printable",
+   "sub": "Offers, AAMC dates + getting ready",
+   "pages": [
+    1,
+    2
+   ],
+   "title": "Med School Acceptance Next Steps Printable",
+   "description": "Print a free two-page checklist for after your med school acceptance: offer details, AAMC spring steps, comparing offers, financial aid and getting ready to start. You did it!"
+  }
+ ]
+}
