@@ -2281,5 +2281,29 @@
   "expires": null,
   "status": "queued",
   "publish_at": "2026-12-29T20:07:00Z"
+ },
+ {
+  "id": "premed-four-year-roadmap-6",
+  "post": "premed-four-year-roadmap",
+  "board": "medschool",
+  "image": "pins/premed-four-year-roadmap-6.jpg",
+  "title": "The Premed Habits That Matter Every Single Year",
+  "description": "Whatever year you're in, a few premed habits stay the same: protect sleep and grades, log your hours the same week and choose activities you truly care about. Free year-by-year premed roadmap printable!",
+  "template": "list",
+  "expires": null,
+  "status": "queued",
+  "publish_at": "2026-12-30T15:22:00Z"
+ },
+ {
+  "id": "premed-four-year-roadmap-7",
+  "post": "premed-four-year-roadmap",
+  "board": "medschool",
+  "image": "pins/premed-four-year-roadmap-7.jpg",
+  "title": "Premed New Semester Check-In (Free Year-by-Year Roadmap)",
+  "description": "Starting a new semester? Take five minutes with a year-by-year premed roadmap to see what's done and what's next. It's a sample, not a rule, so go at your own pace! Free printable.",
+  "template": "hook",
+  "expires": null,
+  "status": "queued",
+  "publish_at": "2027-01-03T15:22:00Z"
  }
 ]
