@@ -159,6 +159,28 @@
    ],
    "title": "Free Printable Anki Planner for Med School (2-Week Tracker)",
    "description": "Track your daily Anki reviews, new cards and time for your first two weeks, plus a setup checklist and weekly check-in. Free two-page printable for med students starting Anki!"
+  },
+  {
+   "template": "list",
+   "headline": "A simple daily Anki loop",
+   "kicker": "Anki for med school",
+   "items": [
+    "Do all due reviews first",
+    "Add today's new cards",
+    "Stop at a set time",
+    "Sync before bed"
+   ],
+   "title": "A Simple Daily Anki Routine for Med School",
+   "description": "New to Anki in med school? A simple daily loop: do all your due reviews first, add today's new cards from today's lectures, stop at a set time and sync before bed. Free two-week Anki starter planner!"
+  },
+  {
+   "template": "hook",
+   "kicker": "Anki beginner tip",
+   "quote": "Every new card today turns into reviews for weeks.",
+   "headline": "Start with a number that feels too easy",
+   "sub": "Free Anki starter planner",
+   "title": "How Many New Anki Cards a Day? Start Smaller Than You Think",
+   "description": "There's no magic number of new Anki cards, but every new card adds weeks of reviews. Start with a number that feels a little too easy, watch your review time for two weeks, then adjust. Free planner!"
   }
  ]
 }

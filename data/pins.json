@@ -2305,5 +2305,89 @@
   "expires": null,
   "status": "queued",
   "publish_at": "2027-01-03T15:22:00Z"
+ },
+ {
+  "id": "how-to-take-notes-in-med-school-1",
+  "post": "how-to-take-notes-in-med-school",
+  "board": "medlife",
+  "image": "pins/how-to-take-notes-in-med-school-1.jpg",
+  "title": "How to Take Notes in Med School (Free Note Template)",
+  "description": "Med school notes work best when they turn into self-quizzing! Skip copying slides, write questions instead of paragraphs, flag what confused you and quiz yourself after lecture. Free lecture notes page!",
+  "template": "list",
+  "expires": null,
+  "status": "queued",
+  "publish_at": "2026-12-28T20:07:00Z"
+ },
+ {
+  "id": "how-to-take-notes-in-med-school-2",
+  "post": "how-to-take-notes-in-med-school",
+  "board": "medlife",
+  "image": "pins/how-to-take-notes-in-med-school-2.jpg",
+  "title": "Stop Copying Slides: A Better Way to Take Med School Notes",
+  "description": "Lots of med students find that copying lecture slides into notes takes hours and doesn't stick. Try writing a few questions per lecture to quiz yourself on instead. Free printable notes page!",
+  "template": "hook",
+  "expires": null,
+  "status": "queued",
+  "publish_at": "2026-12-30T20:07:00Z"
+ },
+ {
+  "id": "how-to-take-notes-in-med-school-3",
+  "post": "how-to-take-notes-in-med-school",
+  "board": "medlife",
+  "image": "pins/how-to-take-notes-in-med-school-3.jpg",
+  "title": "Free Med School Lecture Notes Template (Printable)",
+  "description": "A free one-page lecture notes template for med students: the big picture in three lines, five questions to quiz yourself on, confusing parts to look up and an after-lecture review check. Print a stack!",
+  "template": "split",
+  "expires": null,
+  "status": "queued",
+  "publish_at": "2027-01-01T20:07:00Z"
+ },
+ {
+  "id": "how-to-take-notes-in-med-school-4",
+  "post": "how-to-take-notes-in-med-school",
+  "board": "medlife",
+  "image": "pins/how-to-take-notes-in-med-school-4.jpg",
+  "title": "Med School Notes That Actually Help You Remember",
+  "description": "Turn every lecture into a handful of self-quiz questions, one diagram to redo from memory and a review date. A free printable notes page built around active recall!",
+  "template": "stack",
+  "expires": null,
+  "status": "queued",
+  "publish_at": "2027-01-03T20:07:00Z"
+ },
+ {
+  "id": "how-to-take-notes-in-med-school-5",
+  "post": "how-to-take-notes-in-med-school",
+  "board": "medlife",
+  "image": "pins/how-to-take-notes-in-med-school-5.jpg",
+  "title": "Med School Lecture Notes Page Printable",
+  "description": "Print a free lecture notes page for med school, one per lecture: big picture, self-quiz questions, confusing parts and an after-lecture review check. Small and simple, you've got this!",
+  "template": "fan",
+  "expires": null,
+  "status": "queued",
+  "publish_at": "2027-01-05T20:07:00Z"
+ },
+ {
+  "id": "anki-for-med-school-beginners-6",
+  "post": "anki-for-med-school-beginners",
+  "board": "medlife",
+  "image": "pins/anki-for-med-school-beginners-6.jpg",
+  "title": "A Simple Daily Anki Routine for Med School",
+  "description": "New to Anki in med school? A simple daily loop: do all your due reviews first, add today's new cards from today's lectures, stop at a set time and sync before bed. Free two-week Anki starter planner!",
+  "template": "list",
+  "expires": null,
+  "status": "queued",
+  "publish_at": "2027-01-01T15:52:00Z"
+ },
+ {
+  "id": "anki-for-med-school-beginners-7",
+  "post": "anki-for-med-school-beginners",
+  "board": "medlife",
+  "image": "pins/anki-for-med-school-beginners-7.jpg",
+  "title": "How Many New Anki Cards a Day? Start Smaller Than You Think",
+  "description": "There's no magic number of new Anki cards, but every new card adds weeks of reviews. Start with a number that feels a little too easy, watch your review time for two weeks, then adjust. Free planner!",
+  "template": "hook",
+  "expires": null,
+  "status": "queued",
+  "publish_at": "2027-01-05T15:52:00Z"
  }
 ]

@@ -662,7 +662,43 @@
   "category": "med-school",
   "keyword": "study tips",
   "publish_by": "2026-12-23",
-  "status": "",
+  "status": "published",
   "note": "'study tips' avg 65; active recall framing, no overlap with study-tips post"
+ },
+ {
+  "slug": "premed-new-year-goals",
+  "title": "Premed Goals for the New Year (Free Goal Planner)",
+  "category": "applying",
+  "keyword": "pre med",
+  "publish_by": "2027-01-04",
+  "status": "",
+  "note": "gentle, small goals per year of premed; no invented stats"
+ },
+ {
+  "slug": "amcas-work-and-activities",
+  "title": "How to Write AMCAS Work and Activities (Free Worksheet)",
+  "category": "applying",
+  "keyword": "amcas",
+  "publish_by": "2027-01-11",
+  "status": "",
+  "note": "limits (15 entries, 700 chars, 3 most meaningful, 1325 extra chars) only from the current AAMC AMCAS guide; never write essay text"
+ },
+ {
+  "slug": "med-school-sleep-schedule",
+  "title": "How to Protect Your Sleep in Med School (Free Sleep + Study Planner)",
+  "category": "med-school",
+  "keyword": "study tips",
+  "publish_by": "2027-01-18",
+  "status": "",
+  "note": "habits and planning only, no medical advice; point to school wellness resources"
+ },
+ {
+  "slug": "clinical-volunteering-ideas-premed",
+  "title": "Clinical Volunteering Ideas for Premeds (Free Hours Log)",
+  "category": "applying",
+  "keyword": "pre med",
+  "publish_by": "2027-01-25",
+  "status": "",
+  "note": "types of clinical vs non-clinical experience; no claims about required hours"
  }
 ]

@@ -72,7 +72,8 @@ runway = (future[-1] - now).days if future else 0
 posts = load_posts(now)
 if posts:
     age = (now - posts[0]["date_dt"]).days
-    (ok if age <= 4 else bad).append(f"Last post: {posts[0]['slug']} ({age} day(s) ago), {len(posts)} live")
+    # weekly posts and run logs since 2026-12-23
+    (ok if age <= 8 else bad).append(f"Last post: {posts[0]['slug']} ({age} day(s) ago), {len(posts)} live")
 else:
     bad.append("Last post: no posts live")
 
@@ -81,9 +82,9 @@ logs = sorted(f for f in os.listdir(runs) if f.endswith(".md")) if os.path.isdir
 if logs:
     last = dt.date.fromisoformat(logs[-1][:10])
     gap = (now.date() - last).days
-    (ok if gap <= 2 else bad).append(f"Daily writer: last run log {logs[-1]} ({gap} day(s) ago)")
+    (ok if gap <= 8 else bad).append(f"Weekly writer: last run log {logs[-1]} ({gap} day(s) ago)")
 else:
-    bad.append("Daily writer: no run logs yet")
+    bad.append("Weekly writer: no run logs yet")
 
 print(f"## {SITE['name']} health · {now:%Y-%m-%d %H:%M} UTC\n")
 print("**Needs attention**\n" + "\n".join(f"- {x}" for x in bad) + "\n" if bad else "**All green.**\n")

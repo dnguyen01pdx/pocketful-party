@@ -1,0 +1,111 @@
+{
+ "slug": "how-to-take-notes-in-med-school",
+ "title": "Lecture Notes Page",
+ "subtitle": "notes that turn into recall",
+ "theme": "study",
+ "type": "fill",
+ "board": "medlife",
+ "site_label": "med mapped",
+ "note": "One page per lecture. Keep it short: the goal isn't to copy the slides, it's to leave with questions you can quiz yourself on later. Print a stack and keep them in a binder by block.",
+ "sections": [
+  {
+   "h": "Lecture",
+   "lines": [
+    "~Title + date:",
+    "~Block / course:",
+    "~Learning objectives I'll check myself against:"
+   ]
+  },
+  {
+   "h": "The big picture (3 lines max)",
+   "lines": [
+    "~",
+    "~",
+    "~"
+   ]
+  },
+  {
+   "h": "Questions to quiz myself on",
+   "lines": [
+    "~Q1:",
+    "~Q2:",
+    "~Q3:",
+    "~Q4:",
+    "~Q5:"
+   ]
+  },
+  {
+   "h": "Confusing parts (look up or ask)",
+   "lines": [
+    "~",
+    "~"
+   ]
+  },
+  {
+   "h": "Connect it",
+   "lines": [
+    "~This links to (an earlier lecture or topic):",
+    "~One drawing or table I'll redo from memory:"
+   ]
+  },
+  {
+   "h": "After lecture",
+   "lines": [
+    "~Explained it out loud without notes? (Y / not yet)",
+    "~Cards made or premade cards unsuspended? (Y / not yet)",
+    "~Review again on (date):"
+   ]
+  }
+ ],
+ "pins": [
+  {
+   "template": "list",
+   "headline": "How to take notes in med school",
+   "kicker": "Med school study tips",
+   "items": [
+    "Don't copy the slides",
+    "Write questions, not paragraphs",
+    "Note what confused you",
+    "Redo one diagram from memory",
+    "Quiz yourself after lecture"
+   ],
+   "title": "How to Take Notes in Med School (Free Note Template)",
+   "description": "Med school notes work best when they turn into self-quizzing! Skip copying slides, write questions instead of paragraphs, flag what confused you and quiz yourself after lecture. Free lecture notes page!"
+  },
+  {
+   "template": "hook",
+   "kicker": "Med school notes tip",
+   "quote": "If your notes are just the slides again, you're doing the work twice.",
+   "headline": "Write questions instead",
+   "sub": "Free lecture notes template",
+   "title": "Stop Copying Slides: A Better Way to Take Med School Notes",
+   "description": "Lots of med students find that copying lecture slides into notes takes hours and doesn't stick. Try writing a few questions per lecture to quiz yourself on instead. Free printable notes page!"
+  },
+  {
+   "template": "split",
+   "headline": "One page per lecture",
+   "kicker": "Free printable",
+   "sub": "Big picture, self-quiz questions, confusing parts and an after-lecture check.",
+   "page": 1,
+   "title": "Free Med School Lecture Notes Template (Printable)",
+   "description": "A free one-page lecture notes template for med students: the big picture in three lines, five questions to quiz yourself on, confusing parts to look up and an after-lecture review check. Print a stack!"
+  },
+  {
+   "template": "stack",
+   "headline": "Notes that turn into recall",
+   "kicker": "Med student note template",
+   "page": 1,
+   "title": "Med School Notes That Actually Help You Remember",
+   "description": "Turn every lecture into a handful of self-quiz questions, one diagram to redo from memory and a review date. A free printable notes page built around active recall!"
+  },
+  {
+   "template": "fan",
+   "headline": "Lecture notes page for med school",
+   "kicker": "Free printable",
+   "sub": "Print one for every lecture",
+   "pages": [1, 1, 1],
+   "title": "Med School Lecture Notes Page Printable",
+   "description": "Print a free lecture notes page for med school, one per lecture: big picture, self-quiz questions, confusing parts and an after-lecture review check. Small and simple, you've got this!"
+  }
+ ]
+}
