@@ -13,7 +13,7 @@ printable_pages: 2
 ---
 If you're planning to apply next cycle, winter break is honestly a great time to start your school list. It's quiet, there's no deadline breathing down your neck yet, and getting it roughly right now makes the whole spring so much calmer!
 
-I applied in the 2025-2026 cycle, and I remember how overwhelming that blank list felt. There are more than 150 MD programs, everyone online has a different opinion, and it's easy to either aim way too high or just copy someone else's list. So here's a step-by-step way to build yours, based on the AAMC's own advice and the tips that come up again and again on r/premed and from advisors. There's a free two-page worksheet to fill in as you go.
+I applied in the 2025-2026 cycle, and a blank school list can feel overwhelming. There are more than 150 MD programs, everyone online has a different opinion, and it's easy to either aim way too high or just copy someone else's list. So here's a step-by-step way to build yours, based on the AAMC's own advice and the tips that come up again and again on r/premed and from advisors. There's a free two-page worksheet to fill in as you go.
 
 [[printable]]
 

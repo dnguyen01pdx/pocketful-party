@@ -42,7 +42,7 @@ Two things about those dates matter more than they look. First, AMCAS has to ver
 ## Fall and winter before you apply
 
 - **Study for and take the MCAT** if you haven't. For the 2027 testing year, AAMC lists the registration fee at **$360** ($145 with the Fee Assistance Program).
-- **Ask for letters.** Ask early, ask in person or by a real email, and give each writer your CV, a short note on what you'd like them to speak to, and a deadline a few weeks before you actually need it. AMCAS lets you enter up to 10 letters, and most applicants send two or three, so check each school's requirements.
+- **Ask for letters.** Ask early, ask in person or by a real email, and give each writer your CV, a short note on what you'd like them to speak to, and a deadline a few weeks before you actually need it. AMCAS lets you enter up to 10 letters, and each school sets how many it wants, so check each school's requirements.
 - **Apply for the Fee Assistance Program before you register for anything.** FAP benefits aren't retroactive. If you qualify, it waives AMCAS fees for up to 20 schools and lowers the MCAT fee, so the order really matters!
 
 ## January to April

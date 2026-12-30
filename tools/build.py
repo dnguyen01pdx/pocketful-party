@@ -150,11 +150,13 @@ def layout(title, body, desc="", canonical="", image="", kind="website", extra_h
 <link rel="icon" type="image/png" sizes="192x192" href="{rel('img/favicon-192.png')}"><link rel="apple-touch-icon" href="{rel('apple-touch-icon.png')}">
 {FONTS}<link rel="stylesheet" href="{rel('css/site.css')}?v={CSS_VER}">{extra_head}
 </head><body>
+<a class="skip" href="#main">Skip to content</a>
 <header class="top"><a class="brand" href="{rel()}">{logo(38)}<span>{wordmark()}</span></a>
-<nav><a href="{rel('applying/')}">Applying</a><a href="{rel('med-school/')}">Med school</a><a href="{SITE['atlas']['url']}" rel="noopener">MD Atlas</a><a href="{rel('about/')}">About</a><a href="{SITE['etsy_shop']}" rel="noopener">Shop</a></nav></header>
-<main>{body}</main>
+<nav aria-label="Main"><a href="{rel('applying/')}">Applying</a><a href="{rel('med-school/')}">Med school</a><a href="{SITE['atlas']['url']}" rel="noopener">MD Atlas</a><a href="{rel('about/')}">About</a><a href="{SITE['etsy_shop']}" rel="noopener">Shop</a></nav></header>
+<main id="main">{body}</main>
 <footer class="foot"><div>{logo(22)} {SITE['name']} · the road to med school, mapped out</div>
-<div><a href="{SITE['atlas']['url']}" rel="noopener">MD Atlas (try it free)</a> · <a href="{rel('about/')}">About</a> · <a href="{SITE['instagram']}" rel="noopener">Instagram</a> · <a href="{SITE['pinterest_url']}" rel="noopener">Pinterest</a> · <a href="{rel('disclosure/')}">Disclosure</a> · <a href="{rel('privacy/')}">Privacy</a> · <a href="{rel('feed.xml')}">RSS</a></div></footer>
+<div><a href="{SITE['atlas']['url']}" rel="noopener">MD Atlas (try it free)</a> · <a href="{rel('about/')}">About</a> · <a href="{SITE['instagram']}" rel="noopener">Instagram</a> · <a href="{SITE['pinterest_url']}" rel="noopener">Pinterest</a> · <a href="{rel('disclosure/')}">Disclosure</a> · <a href="{rel('privacy/')}">Privacy</a> · <a href="{rel('terms/')}">Terms</a> · <a href="mailto:{SITE['contact_email']}">Contact</a> · <a href="{rel('feed.xml')}">RSS</a></div>
+<div class="legal">&copy; {dt.datetime.now().year} {SITE['name']}. General information from one student, not professional advice. Not affiliated with or endorsed by the AAMC or any school. MCAT, AMCAS and MSAR are trademarks of the AAMC; other names belong to their owners.</div></footer>
 {tracker()}</body></html>"""
 
 
@@ -237,8 +239,8 @@ def main():
                 f'<div class="meta">By {SITE["author"]} · {p["date_dt"]:%B %-d, %Y}</div></header>')
         cover = (f'<img class="cover" src="{rel(p["cover"])}" alt="{html.escape(p.get("cover_alt", p["title"]))}" width="1000" height="1500">'
                  if p.get("cover") else "")
-        disclose = (f'<p class="disc">Heads up: links to {SITE["shop_name"]} go to my own Etsy shop. '
-                    'I make a little if you buy, and the free printable here stays free either way.</p>')
+        disclose = (f'<p class="disc">Heads up: links to {SITE["shop_name"]} go to my own Etsy shop, and MD Atlas is my own app (free version, plus a paid Pro tier). '
+                    'I make a little if you buy, and the free printable here stays free either way. This is general information, not professional advice.</p>')
         byline = (f'<aside class="author">{logo(46)}<div><div class="dl-k">Who writes this</div>'
                   f'<p>{html.escape(SITE["author_bio"])} <a href="{rel("about/")}">More about me</a></p></div></aside>')
         ld = json.dumps({"@context": "https://schema.org", "@type": "Article", "headline": p["title"],

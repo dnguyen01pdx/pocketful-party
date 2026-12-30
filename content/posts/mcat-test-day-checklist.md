@@ -13,7 +13,7 @@ printable_pages: 2
 ---
 If your MCAT is coming up in January, you're probably deep in full-lengths right now, and test day itself might feel like this big, fuzzy thing at the end of the tunnel. What do you bring? What happens at check-in? Can you eat during breaks? What if your ID is wrong? Those little logistics questions can take up a surprising amount of brain space when you'd rather be thinking about amino acids!
 
-I took the MCAT myself before applying, so I remember how much I wanted test day to feel boring and predictable. This checklist pulls together the official rules from the AAMC's MCAT pages for the 2027 testing year (the MCAT Essentials, effective October 2026) with the test day tips that keep coming up again and again from people who've been there. There's a free two-page printable at the end.
+I took the MCAT myself before applying, and the goal for test day is simple: boring and predictable. This checklist pulls together the official rules from the AAMC's MCAT pages for the 2027 testing year (the MCAT Essentials, effective October 2026) with the test day tips that keep coming up again and again from people who've been there. There's a free two-page printable at the end.
 
 [[printable]]
 

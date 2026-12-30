@@ -25,7 +25,7 @@ In 2013, a team of psychologists led by John Dunlosky published a big review of 
 - **Moderate utility:** interleaved practice (mixing topics), self-explanation and elaborative interrogation (asking yourself *why* something is true).
 - **Low utility:** rereading, highlighting, summarizing, and a couple of memory tricks.
 
-That low list stung a little when I first read it, because rereading and highlighting are *so* comfortable! They feel productive because the material starts to look familiar. But familiar isn't the same as being able to pull it out of your head on an exam. Almost every tip below is just a way to do more of the top of that list and less of the bottom.
+That low list can sting a little, because rereading and highlighting are *so* comfortable! They feel productive because the material starts to look familiar. But familiar isn't the same as being able to pull it out of your head on an exam. Almost every tip below is just a way to do more of the top of that list and less of the bottom.
 
 ## 1. Close the notes and quiz yourself first
 

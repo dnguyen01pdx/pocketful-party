@@ -22,5 +22,5 @@ I also make application tracker spreadsheets and sell them in my Etsy shop, [Med
 
 I use AI tools to help draft posts and lay out the printables, the same way you might use spell check or a design app. Fees, dates and rules are checked against the official source (AAMC, CASPA, AADSAS, VMCAS, ERAS) before a post goes up, and each post says where the numbers come from. Fees change every cycle, so always confirm on the official page before you pay.
 
-Nothing here is official admissions advice, and I don't speak for any school. If something is wrong or out of date, tell me in a comment on the Pinterest pin and I'll happily fix it. Thanks for reading, and good luck out there!
+Nothing here is official admissions advice, and I don't speak for any school. If something is wrong or out of date, email me at [mdatlas.help@gmail.com](mailto:mdatlas.help@gmail.com) and I'll happily fix it. The fine print lives on the [terms](/terms/), [privacy](/privacy/) and [disclosure](/disclosure/) pages. Thanks for reading, and good luck out there!
 
